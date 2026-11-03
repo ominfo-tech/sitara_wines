@@ -1,0 +1,43 @@
+{
+  "category": "Rum",
+  "slug": "rum",
+  "tagline": "Dark, spiced & timeless",
+  "image": "/images/products/rum__Old_Monk_XXX.webp",
+  "products": [
+    {
+      "id": "rum-01",
+      "name": "Old Monk XXX",
+      "note": "Classic Vatted Dark Rum",
+      "subcategory": "Rum",
+      "image": "/images/products/rum__Old_Monk_XXX.webp"
+    },
+    {
+      "id": "rum-02",
+      "name": "Bacardi Black",
+      "note": "Premium Dark Rum",
+      "subcategory": "Rum",
+      "image": "/images/products/rum__Bacardi_Black.webp"
+    },
+    {
+      "id": "rum-03",
+      "name": "Alpha Bull",
+      "note": "Craft Dark Rum",
+      "subcategory": "Rum",
+      "image": "/images/products/rum__Alpha_Bull.webp"
+    },
+    {
+      "id": "rum-04",
+      "name": "McDowell's No.1 Dark Rum",
+      "note": "Celebration Rum",
+      "subcategory": "Rum",
+      "image": "/images/products/rum__McDowell_s_No_1_Dark_Rum.webp"
+    },
+    {
+      "id": "rum-05",
+      "name": "Captain Morgan (Diageo)",
+      "note": "Original Spiced Rum",
+      "subcategory": "Spiced Rum",
+      "image": "/images/products/rum__Captain_Morgan.webp"
+    }
+  ]
+}

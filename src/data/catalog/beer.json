@@ -1,0 +1,162 @@
+{
+  "category": "Beer",
+  "slug": "beer",
+  "tagline": "Classic Indian & World Craft Brews",
+  "image": "/images/products/bottles__kingfisher_premium.webp",
+  "products": [
+    {
+      "id": "beer-01",
+      "name": "Kingfisher Premium",
+      "note": "Mild / Premium Lager",
+      "subcategory": "Classic Beer",
+      "image": "/images/products/bottles__kingfisher_premium.webp"
+    },
+    {
+      "id": "beer-07",
+      "name": "Tuborg Strong",
+      "note": "",
+      "subcategory": "Classic Beer",
+      "image": "/images/products/beer__Tuborg_Classic_2024.webp"
+    },
+    {
+      "id": "beer-16",
+      "name": "Budweiser Magnum",
+      "note": "Strong",
+      "subcategory": "Classic Beer",
+      "image": "/images/products/beer__Budweiser_Magnum_2023.webp"
+    },
+    {
+      "id": "beer-14",
+      "name": "Carlsberg Elephant Strong",
+      "note": "Strong",
+      "subcategory": "Classic Beer",
+      "image": "/images/products/bottles__carlsberg_elephant_strong.webp"
+    },
+    {
+      "id": "beer-12",
+      "name": "London Pilsner (LP) Strong",
+      "note": "LP Strong Lager",
+      "subcategory": "Classic Beer",
+      "image": "/images/products/bottles__lp_strong.webp"
+    },
+    {
+      "id": "beer-18",
+      "name": "Royal Challenge",
+      "note": "",
+      "subcategory": "Classic Beer",
+      "image": "/images/products/beer__Royal_Challenge_2024.webp"
+    },
+    {
+      "id": "beer-02",
+      "name": "Kingfisher Strong",
+      "note": "",
+      "subcategory": "Classic Beer",
+      "image": "/images/products/beer__Kingfisher_Strong_2021.webp"
+    },
+    {
+      "id": "beer-05",
+      "name": "Kingfisher Ultra",
+      "note": "",
+      "subcategory": "Classic Beer",
+      "image": "/images/products/beer__Kingfisher_Ultra_2022.webp"
+    },
+    {
+      "id": "beer-06",
+      "name": "Kingfisher Ultra Max",
+      "note": "",
+      "subcategory": "Classic Beer",
+      "image": "/images/products/beer__Kingfisher_Ultra_Max_2021.webp"
+    },
+    {
+      "id": "beer-19",
+      "name": "Khajuraho Strong",
+      "note": "Super Strong Beer",
+      "subcategory": "Classic Beer",
+      "image": "/images/products/bottles__khajuraho_strong.webp"
+    },
+    {
+      "id": "beer-20",
+      "name": "Cannon 10000",
+      "note": "",
+      "subcategory": "Classic Beer",
+      "image": "/images/products/beer__Cannon_10000_2022.webp"
+    },
+    {
+      "id": "beer-21",
+      "name": "Haywards 2000",
+      "note": "",
+      "subcategory": "Classic Beer",
+      "image": "/images/products/beer__Haywards_2000_2021.webp"
+    },
+    {
+      "id": "beer-22",
+      "name": "Shotgun",
+      "note": "15% Alc",
+      "subcategory": "Classic Beer",
+      "image": "/images/products/beer__Shotgun.webp"
+    },
+    {
+      "id": "beer-23",
+      "name": "Hoegaarden",
+      "note": "Peach / Rose / Wheat",
+      "subcategory": "Premium Beer",
+      "image": "/images/products/beer__Hoegaarden.webp"
+    },
+    {
+      "id": "beer-24",
+      "name": "Kronenbourg 1664 Blanc",
+      "note": "1664 Blanc",
+      "subcategory": "Premium Beer",
+      "image": "/images/products/beer__Kronenbourg_1664_Blanc.webp"
+    },
+    {
+      "id": "beer-25",
+      "name": "Corona Extra",
+      "note": "",
+      "subcategory": "Premium Beer",
+      "image": "/images/products/beer__Corona_Extra.webp"
+    },
+    {
+      "id": "beer-26",
+      "name": "Heineken Silver",
+      "note": "",
+      "subcategory": "Premium Beer",
+      "image": "/images/products/beer__Heineken_Silver.webp"
+    },
+    {
+      "id": "beer-27",
+      "name": "Gorilla OG Hard",
+      "note": "",
+      "subcategory": "Premium Beer",
+      "image": "/images/products/beer__Gorilla_OG_Hard.webp"
+    },
+    {
+      "id": "beer-29",
+      "name": "IBC Wituno",
+      "note": "",
+      "subcategory": "Premium Beer",
+      "image": "/images/products/beer__IBC_Wituno.webp"
+    },
+    {
+      "id": "beer-30",
+      "name": "Bira Boom Super Strong",
+      "note": "",
+      "subcategory": "Premium Beer",
+      "image": "/images/products/beer__Bira_Boom_Super_Strong.webp"
+    },
+    {
+      "id": "beer-34",
+      "name": "Godfather Strong",
+      "note": "",
+      "subcategory": "Premium Beer",
+      "image": "/images/products/beer__Godfather_Strong.webp"
+    },
+    {
+      "id": "beer-35",
+      "name": "Bro Code",
+      "note": "All flavours",
+      "subcategory": "Premium Beer",
+      "image": "/images/products/beer__Bro_Code.webp"
+    }
+  ]
+}

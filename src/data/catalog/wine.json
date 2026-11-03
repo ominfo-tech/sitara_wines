@@ -1,0 +1,69 @@
+{
+  "category": "Wine",
+  "slug": "wine",
+  "tagline": "Everyday & Estate Indian Wines",
+  "image": "/images/products/wines__Sula.webp",
+  "products": [
+    {
+      "id": "wine-04",
+      "name": "Fratelli",
+      "note": "Estate Red & White",
+      "image": "/images/products/wines__Fratelli.webp"
+    },
+    {
+      "id": "wine-01",
+      "name": "Sula",
+      "note": "Estate Collection",
+      "image": "/images/products/wines__Sula.webp"
+    },
+    {
+      "id": "wine-05",
+      "name": "Fratelli Kyra",
+      "note": "Premium Red",
+      "image": "/images/products/wines__Fratelli_Kyra.webp"
+    },
+    {
+      "id": "wine-06",
+      "name": "Fratelli Ziva",
+      "note": "Aromatic White & Red",
+      "image": "/images/products/wines__Fratelli_Ziva.webp"
+    },
+    {
+      "id": "wine-02",
+      "name": "Sula Cabernet Shiraz",
+      "note": "Red Wine",
+      "image": "/images/products/wines__Sula_Cabernet_Shiraz.webp"
+    },
+    {
+      "id": "wine-03",
+      "name": "Samara",
+      "note": "Red / White Wine",
+      "image": "/images/products/wines__Samara.webp"
+    },
+    {
+      "id": "wine-07",
+      "name": "York All Rounder",
+      "note": "Nashik Reserve",
+      "image": "/images/products/wines__York_All_Rounder.webp"
+    },
+    {
+      "id": "wine-08",
+      "name": "Port 10000",
+      "note": "Fortified Port Wine",
+      "image": "/images/products/wines__Port_10000.webp"
+    },
+    {
+      "id": "wine-09",
+      "name": "Dia",
+      "note": "Sparkling Wine",
+      "image": "/images/products/wines__Dia.webp"
+    },
+    {
+      "id": "wine-sula-zinfandel-rose",
+      "name": "Sula Zinfandel Rosé",
+      "note": "Estate Rosé Wine",
+      "subcategory": "Rosé Wine",
+      "image": "/images/products/bottles__sula_zinfandel_rose.webp"
+    }
+  ]
+}

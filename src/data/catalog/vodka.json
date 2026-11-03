@@ -1,0 +1,57 @@
+{
+  "category": "Vodka",
+  "slug": "vodka",
+  "tagline": "Clean, crisp & smooth spirits",
+  "image": "/images/products/vodka__Absolut.webp",
+  "products": [
+    {
+      "id": "vodka-02",
+      "name": "Romanov",
+      "note": "Classic Grain Vodka",
+      "subcategory": "Vodka",
+      "image": "/images/products/vodka__Romanov.webp"
+    },
+    {
+      "id": "vodka-magic-moments",
+      "name": "Magic Moments",
+      "note": "Remix Grain Vodka",
+      "subcategory": "Vodka",
+      "image": "/images/products/bottles__magic_moments.webp"
+    },
+    {
+      "id": "vodka-01",
+      "name": "Smirnoff",
+      "note": "Triple Distilled",
+      "subcategory": "Vodka",
+      "image": "/images/products/vodka__Smirnoff.webp"
+    },
+    {
+      "id": "vodka-03",
+      "name": "Absolut",
+      "note": "Swedish Premium",
+      "subcategory": "Vodka",
+      "image": "/images/products/vodka__Absolut.webp"
+    },
+    {
+      "id": "vodka-04",
+      "name": "White Mischief",
+      "note": "Triple Filtered",
+      "subcategory": "Vodka",
+      "image": "/images/products/vodka__White_Mischief.webp"
+    },
+    {
+      "id": "vodka-grand-master",
+      "name": "Grand Master",
+      "note": "Triple Filtered",
+      "subcategory": "Vodka",
+      "image": "/images/products/bottles__grand_master.webp"
+    },
+    {
+      "id": "vodka-master-delight",
+      "name": "Master Delight",
+      "note": "Smooth Blend",
+      "subcategory": "Vodka",
+      "image": "/images/products/bottles__master_delight.webp"
+    }
+  ]
+}

@@ -1,0 +1,190 @@
+{
+  "category": "Whiskey",
+  "slug": "whiskey",
+  "tagline": "Blended malts & Indian classics",
+  "image": "/images/products/whiskey__Blenders_Pride.webp",
+  "products": [
+    {
+      "id": "whk-01",
+      "name": "Blenders Pride",
+      "note": "Blended Grain",
+      "subcategory": "Classic Whiskey",
+      "image": "/images/products/whiskey__Blenders_Pride.webp"
+    },
+    {
+      "id": "whk-03",
+      "name": "Classic Gold",
+      "note": "Deluxe Indian Whisky",
+      "subcategory": "Classic Whiskey",
+      "image": "/images/products/bottles__classic_gold.webp"
+    },
+    {
+      "id": "whk-04",
+      "name": "McDowell's No.1",
+      "note": "Original",
+      "subcategory": "Classic Whiskey",
+      "image": "/images/products/whiskey__McDowell_s_No_1.webp"
+    },
+    {
+      "id": "whk-05",
+      "name": "DSP Black",
+      "note": "",
+      "subcategory": "Classic Whiskey",
+      "image": "/images/products/whiskey__DSP_Black.webp"
+    },
+    {
+      "id": "whk-06",
+      "name": "Darbi",
+      "note": "",
+      "subcategory": "Classic Whiskey",
+      "image": "/images/products/whiskey__Darbi.webp"
+    },
+    {
+      "id": "whk-07",
+      "name": "Imperial Blue",
+      "note": "",
+      "subcategory": "Classic Whiskey",
+      "image": "/images/products/whiskey__Imperial_Blue.webp"
+    },
+    {
+      "id": "whk-08",
+      "name": "Royal Stag",
+      "note": "",
+      "subcategory": "Classic Whiskey",
+      "image": "/images/products/whiskey__Royal_Stag.webp"
+    },
+    {
+      "id": "whk-09",
+      "name": "Royal Challenge",
+      "note": "",
+      "subcategory": "Classic Whiskey",
+      "image": "/images/products/whiskey__Royal_Challenge.webp"
+    },
+    {
+      "id": "whk-10",
+      "name": "Officer's Choice",
+      "note": "",
+      "subcategory": "Classic Whiskey",
+      "image": "/images/products/whiskey__Officer_s_Choice.webp"
+    },
+    {
+      "id": "whk-11",
+      "name": "Antiquity Blue",
+      "note": "",
+      "subcategory": "Classic Whiskey",
+      "image": "/images/products/whiskey__Antiquity_Blue.webp"
+    },
+    {
+      "id": "whk-12",
+      "name": "Rockford Reserve",
+      "note": "",
+      "subcategory": "Classic Whiskey",
+      "image": "/images/products/whiskey__Rockford_Reserve.webp"
+    },
+    {
+      "id": "whk-13",
+      "name": "Director's Special",
+      "note": "",
+      "subcategory": "Classic Whiskey",
+      "image": "/images/products/whiskey__Director_s_Special.webp"
+    },
+    {
+      "id": "whk-14",
+      "name": "Iconic White",
+      "note": "",
+      "subcategory": "Classic Whiskey",
+      "image": "/images/products/whiskey__Iconic_White.webp"
+    },
+    {
+      "id": "whk-15",
+      "name": "Sterling Reserve",
+      "note": "",
+      "subcategory": "Classic Whiskey",
+      "image": "/images/products/whiskey__Sterling_Reserve.webp"
+    },
+    {
+      "id": "whk-16",
+      "name": "All Seasons",
+      "note": "",
+      "subcategory": "Classic Whiskey",
+      "image": "/images/products/whiskey__All_Seasons.webp"
+    },
+    {
+      "id": "whk-17",
+      "name": "8 PM",
+      "note": "",
+      "subcategory": "Classic Whiskey",
+      "image": "/images/products/whiskey__8_PM.webp"
+    },
+    {
+      "id": "whk-18",
+      "name": "Oaksmith Gold / Silver",
+      "note": "",
+      "subcategory": "Classic Whiskey",
+      "image": "/images/products/whiskey__Oaksmith_Gold_Silver.webp"
+    },
+    {
+      "id": "whk-19",
+      "name": "100 Pipers",
+      "note": "Blended Scotch",
+      "subcategory": "Classic Whiskey",
+      "image": "/images/products/whiskey__100_Pipers.webp"
+    },
+    {
+      "id": "whk-20",
+      "name": "Teacher's",
+      "note": "Highland Cream",
+      "subcategory": "Classic Whiskey",
+      "image": "/images/products/whiskey__Teacher_s.webp"
+    },
+    {
+      "id": "whk-21",
+      "name": "Ballantine's Finest",
+      "note": "Blended Scotch",
+      "subcategory": "Classic Whiskey",
+      "image": "/images/products/Scotch__Ballantines.webp"
+    },
+    {
+      "id": "whk-royal-green",
+      "name": "Royal Green",
+      "note": "Deluxe Blend",
+      "subcategory": "Classic Whiskey",
+      "image": "/images/products/bottles__royal_green.webp"
+    },
+    {
+      "id": "whk-bombay",
+      "name": "Bombay",
+      "note": "Special Reserve",
+      "subcategory": "Classic Whiskey",
+      "image": "/images/products/bottles__bombay.webp"
+    },
+    {
+      "id": "whk-monkey-shoulder",
+      "name": "Monkey Shoulder",
+      "note": "Blended Malt Scotch",
+      "subcategory": "Premium Whiskey",
+      "image": "/images/products/Scotch__Monkey_Shoulder.webp"
+    },
+    {
+      "id": "whk-rampur",
+      "name": "Rampur Single Malt",
+      "note": "Indian Single Malt Whisky",
+      "subcategory": "Single Malt",
+      "image": "/images/products/bottles__rampur.webp"
+    },
+    {
+      "id": "whk-indri",
+      "name": "Indri Trini",
+      "note": "Three Wood Single Malt",
+      "subcategory": "Single Malt",
+      "image": "/images/products/bottles__indri.webp"
+    },
+    {
+      "id": "whk-drambuie",
+      "name": "Drambuie",
+      "note": "Scotch Whisky Liqueur",
+      "subcategory": "Whisky Liqueur",
+      "image": "/images/products/bottles__drambuie.webp"
+    }
+  ]
+}

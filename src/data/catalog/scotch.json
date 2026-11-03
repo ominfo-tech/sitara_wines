@@ -1,0 +1,78 @@
+{
+  "category": "Scotch",
+  "slug": "scotch",
+  "tagline": "Signature blends & liqueurs",
+  "image": "/images/products/Scotch__Signature.webp",
+  "products": [
+    {
+      "id": "scotch-monkey-shoulder",
+      "name": "Monkey Shoulder",
+      "note": "Blended Malt Scotch",
+      "subcategory": "Scotch",
+      "image": "/images/products/Scotch__Monkey_Shoulder.webp"
+    },
+    {
+      "id": "scotch-the-glenlivet",
+      "name": "The Glenlivet",
+      "note": "Single Malt Scotch",
+      "subcategory": "Scotch",
+      "image": "/images/products/Scotch__The_Glenlivet.webp"
+    },
+    {
+      "id": "scotch-jack-daniels",
+      "name": "Jack Daniel's",
+      "note": "Tennessee Whiskey",
+      "subcategory": "Scotch",
+      "image": "/images/products/Scotch__Jack_Daniels.webp"
+    },
+    {
+      "id": "scotch-dalmore",
+      "name": "Dalmore",
+      "note": "Highland Single Malt",
+      "subcategory": "Scotch",
+      "image": "/images/products/Scotch__Dalmore.webp"
+    },
+    {
+      "id": "scotch-jim-beam",
+      "name": "Jim Beam",
+      "note": "Kentucky Straight Bourbon",
+      "subcategory": "Scotch",
+      "image": "/images/products/Scotch__Jim_Beam.webp"
+    },
+    {
+      "id": "scotch-01",
+      "name": "Signature",
+      "note": "Rare Blend",
+      "subcategory": "Scotch",
+      "image": "/images/products/Scotch__Signature.webp"
+    },
+    {
+      "id": "scotch-02",
+      "name": "Vat 69",
+      "note": "Blended Scotch Whisky",
+      "subcategory": "Scotch",
+      "image": "/images/products/Scotch__Vat_69.webp"
+    },
+    {
+      "id": "scotch-03",
+      "name": "J\u00e4germeister",
+      "note": "Herbal Liqueur",
+      "subcategory": "Liqueur",
+      "image": "/images/products/Scotch__J_germeister.webp"
+    },
+    {
+      "id": "scotch-ballantines",
+      "name": "Ballantine's Finest",
+      "note": "Blended Scotch Whisky",
+      "subcategory": "Scotch",
+      "image": "/images/products/Scotch__Ballantines.webp"
+    },
+    {
+      "id": "scotch-dewars",
+      "name": "Dewar's White Label",
+      "note": "Blended Scotch Whisky",
+      "subcategory": "Scotch",
+      "image": "/images/products/Scotch__dewars_white_label.webp"
+    }
+  ]
+}

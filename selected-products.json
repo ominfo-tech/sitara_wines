@@ -1,0 +1,2726 @@
+[
+  {
+    "id": "beer-01",
+    "name": "Kingfisher Premium",
+    "brand": "Kingfisher",
+    "category": "Beer",
+    "categorySlug": "beer",
+    "subcategory": "Classic Beer",
+    "style": "Lager / Premium Lager",
+    "note": "Mild / Premium Lager",
+    "price": 170,
+    "currency": "INR",
+    "rating": 3.9,
+    "vivinoScore": "3.9",
+    "origin": {
+      "country": "India",
+      "region": "Bengaluru"
+    },
+    "tags": [
+      "CLASSIC BEER",
+      "PREMIUM LAGER",
+      "INDIA",
+      "BENGALURU"
+    ],
+    "bottleType": "beer",
+    "image": "/bottles/kingfisher_premium.png",
+    "source": "Live Website Catalog"
+  },
+  {
+    "id": "beer-02",
+    "name": "Tuborg Classic",
+    "brand": "Tuborg",
+    "category": "Beer",
+    "categorySlug": "beer",
+    "subcategory": "Classic Beer",
+    "style": "Lager",
+    "note": "Classic Brewed Lager",
+    "price": 160,
+    "currency": "INR",
+    "rating": 3.8,
+    "vivinoScore": "3.8",
+    "origin": {
+      "country": "India",
+      "region": "Brewery Select"
+    },
+    "tags": [
+      "CLASSIC BEER",
+      "LAGER",
+      "INDIA",
+      "BREWERY SELECT"
+    ],
+    "bottleType": "beer",
+    "image": "https://res.cloudinary.com/ut5a0auh/image/upload/v1787930528/sitara_wines/beer/Tuborg_Classic_2024.png",
+    "source": "Live Website Catalog"
+  },
+  {
+    "id": "beer-03",
+    "name": "Budweiser Mild",
+    "brand": "Budweiser",
+    "category": "Beer",
+    "categorySlug": "beer",
+    "subcategory": "Classic Beer",
+    "style": "American Lager / King of Beers",
+    "note": "Mild Lager",
+    "price": 210,
+    "currency": "INR",
+    "rating": 4,
+    "vivinoScore": "4.0",
+    "origin": {
+      "country": "USA",
+      "region": "St. Louis"
+    },
+    "tags": [
+      "CLASSIC BEER",
+      "KING OF BEERS",
+      "USA",
+      "ST. LOUIS"
+    ],
+    "bottleType": "beer",
+    "image": "https://res.cloudinary.com/ut5a0auh/image/upload/v1787930463/sitara_wines/beer/Budweiser_Mild_2021.png",
+    "source": "Live Website Catalog"
+  },
+  {
+    "id": "beer-04",
+    "name": "Carlsberg Mild",
+    "brand": "Carlsberg",
+    "category": "Beer",
+    "categorySlug": "beer",
+    "subcategory": "Classic Beer",
+    "style": "Pale Lager",
+    "note": "Danish Pale Lager",
+    "price": 220,
+    "currency": "INR",
+    "rating": 4.1,
+    "vivinoScore": "4.1",
+    "origin": {
+      "country": "Denmark",
+      "region": "International"
+    },
+    "tags": [
+      "CLASSIC BEER",
+      "PALE LAGER",
+      "DENMARK",
+      "INTERNATIONAL"
+    ],
+    "bottleType": "beerGreen",
+    "image": "https://res.cloudinary.com/ut5a0auh/image/upload/v1787930470/sitara_wines/beer/Carlsberg_Mild_2021.png",
+    "source": "Live Website Catalog"
+  },
+  {
+    "id": "beer-05",
+    "name": "London Pilsner Mild",
+    "brand": "London Pilsner",
+    "category": "Beer",
+    "categorySlug": "beer",
+    "subcategory": "Classic Beer",
+    "style": "Lager / Pilsner",
+    "note": "LP Mild",
+    "price": 160,
+    "currency": "INR",
+    "rating": 3.8,
+    "vivinoScore": "3.8",
+    "origin": {
+      "country": "India",
+      "region": "Brewery Select"
+    },
+    "tags": [
+      "CLASSIC BEER",
+      "LAGER",
+      "INDIA",
+      "BREWERY SELECT"
+    ],
+    "bottleType": "beer",
+    "image": "https://res.cloudinary.com/ut5a0auh/image/upload/v1787930518/sitara_wines/beer/London_Pilsner_Mild_2024.png",
+    "source": "Live Website Catalog"
+  },
+  {
+    "id": "beer-06",
+    "name": "Royal Challenge",
+    "brand": "Royal Challenge",
+    "category": "Beer",
+    "categorySlug": "beer",
+    "subcategory": "Classic Beer",
+    "style": "Premium Crisp Lager",
+    "note": "Crisp Premium Lager",
+    "price": 160,
+    "currency": "INR",
+    "rating": 3.8,
+    "vivinoScore": "3.8",
+    "origin": {
+      "country": "India",
+      "region": "Brewery Select"
+    },
+    "tags": [
+      "CLASSIC BEER",
+      "LAGER",
+      "INDIA",
+      "BREWERY SELECT"
+    ],
+    "bottleType": "beer",
+    "image": "https://res.cloudinary.com/ut5a0auh/image/upload/v1787930523/sitara_wines/beer/Royal_Challenge_2024.png",
+    "source": "Live Website Catalog"
+  },
+  {
+    "id": "beer-07",
+    "name": "Tuborg Strong",
+    "brand": "Tuborg",
+    "category": "Beer",
+    "categorySlug": "beer",
+    "subcategory": "Classic Beer",
+    "style": "Strong Lager",
+    "note": "Strong Premium Beer",
+    "price": 160,
+    "currency": "INR",
+    "rating": 3.8,
+    "vivinoScore": "3.8",
+    "origin": {
+      "country": "India",
+      "region": "Brewery Select"
+    },
+    "tags": [
+      "CLASSIC BEER",
+      "LAGER",
+      "INDIA",
+      "BREWERY SELECT"
+    ],
+    "bottleType": "beer",
+    "image": "https://res.cloudinary.com/ut5a0auh/image/upload/v1787930528/sitara_wines/beer/Tuborg_Classic_2024.png",
+    "source": "Live Website Catalog"
+  },
+  {
+    "id": "beer-08",
+    "name": "Tuborg Mild",
+    "brand": "Tuborg",
+    "category": "Beer",
+    "categorySlug": "beer",
+    "subcategory": "Classic Beer",
+    "style": "Mild Lager",
+    "note": "Smooth Mild Lager",
+    "price": 160,
+    "currency": "INR",
+    "rating": 3.8,
+    "vivinoScore": "3.8",
+    "origin": {
+      "country": "India",
+      "region": "Brewery Select"
+    },
+    "tags": [
+      "CLASSIC BEER",
+      "LAGER",
+      "INDIA",
+      "BREWERY SELECT"
+    ],
+    "bottleType": "beer",
+    "image": "https://res.cloudinary.com/ut5a0auh/image/upload/v1787930534/sitara_wines/beer/Tuborg_Mild_2022.png",
+    "source": "Live Website Catalog"
+  },
+  {
+    "id": "beer-09",
+    "name": "Kingfisher Strong",
+    "brand": "Kingfisher",
+    "category": "Beer",
+    "categorySlug": "beer",
+    "subcategory": "Classic Beer",
+    "style": "Strong Lager",
+    "note": "India's Iconic Strong Beer",
+    "price": 170,
+    "currency": "INR",
+    "rating": 3.9,
+    "vivinoScore": "3.9",
+    "origin": {
+      "country": "India",
+      "region": "Bengaluru"
+    },
+    "tags": [
+      "CLASSIC BEER",
+      "STRONG LAGER",
+      "INDIA",
+      "BENGALURU"
+    ],
+    "bottleType": "beer",
+    "image": "https://res.cloudinary.com/ut5a0auh/image/upload/v1787930504/sitara_wines/beer/Kingfisher_Strong_2021.png",
+    "source": "Live Website Catalog"
+  },
+  {
+    "id": "beer-10",
+    "name": "Tuborg Icedraft",
+    "brand": "Tuborg",
+    "category": "Beer",
+    "categorySlug": "beer",
+    "subcategory": "Classic Beer",
+    "style": "Ice Brewed Lager",
+    "note": "Cold Filtered Ice Beer",
+    "price": 160,
+    "currency": "INR",
+    "rating": 3.8,
+    "vivinoScore": "3.8",
+    "origin": {
+      "country": "India",
+      "region": "Brewery Select"
+    },
+    "tags": [
+      "CLASSIC BEER",
+      "LAGER",
+      "INDIA",
+      "BREWERY SELECT"
+    ],
+    "bottleType": "beer",
+    "image": "https://res.cloudinary.com/ut5a0auh/image/upload/v1787930530/sitara_wines/beer/Tuborg_Icedraft_2023.png",
+    "source": "Live Website Catalog"
+  },
+  {
+    "id": "beer-11",
+    "name": "London Pilsner",
+    "brand": "London Pilsner",
+    "category": "Beer",
+    "categorySlug": "beer",
+    "subcategory": "Classic Beer",
+    "style": "Pilsner Lager",
+    "note": "Classic London Pilsner",
+    "price": 160,
+    "currency": "INR",
+    "rating": 3.8,
+    "vivinoScore": "3.8",
+    "origin": {
+      "country": "India",
+      "region": "Brewery Select"
+    },
+    "tags": [
+      "CLASSIC BEER",
+      "LAGER",
+      "INDIA",
+      "BREWERY SELECT"
+    ],
+    "bottleType": "beer",
+    "image": "https://res.cloudinary.com/ut5a0auh/image/upload/v1787930515/sitara_wines/beer/London_Pilsner_2022.png",
+    "source": "Live Website Catalog"
+  },
+  {
+    "id": "beer-12",
+    "name": "London Pilsner (LP) Strong",
+    "brand": "London Pilsner",
+    "category": "Beer",
+    "categorySlug": "beer",
+    "subcategory": "Classic Beer",
+    "style": "Strong Pilsner",
+    "note": "LP Strong Lager",
+    "price": 160,
+    "currency": "INR",
+    "rating": 3.8,
+    "vivinoScore": "3.8",
+    "origin": {
+      "country": "India",
+      "region": "Brewery Select"
+    },
+    "tags": [
+      "CLASSIC BEER",
+      "LAGER",
+      "INDIA",
+      "BREWERY SELECT"
+    ],
+    "bottleType": "beer",
+    "image": "/bottles/lp_strong.png",
+    "source": "Live Website Catalog"
+  },
+  {
+    "id": "beer-13",
+    "name": "Kingfisher Ultra",
+    "brand": "Kingfisher",
+    "category": "Beer",
+    "categorySlug": "beer",
+    "subcategory": "Classic Beer",
+    "style": "Ultra Lager",
+    "note": "Ultra Premium Lager",
+    "price": 170,
+    "currency": "INR",
+    "rating": 3.9,
+    "vivinoScore": "3.9",
+    "origin": {
+      "country": "India",
+      "region": "Bengaluru"
+    },
+    "tags": [
+      "CLASSIC BEER",
+      "ULTRA LAGER",
+      "INDIA",
+      "BENGALURU"
+    ],
+    "bottleType": "beer",
+    "image": "https://res.cloudinary.com/ut5a0auh/image/upload/v1787930507/sitara_wines/beer/Kingfisher_Ultra_2022.png",
+    "source": "Live Website Catalog"
+  },
+  {
+    "id": "beer-14",
+    "name": "Carlsberg Elephant Strong",
+    "brand": "Carlsberg",
+    "category": "Beer",
+    "categorySlug": "beer",
+    "subcategory": "Classic Beer",
+    "style": "Strong Extra Malt Lager",
+    "note": "Strong",
+    "price": 220,
+    "currency": "INR",
+    "rating": 4.1,
+    "vivinoScore": "4.1",
+    "origin": {
+      "country": "Denmark",
+      "region": "International"
+    },
+    "tags": [
+      "CLASSIC BEER",
+      "PALE LAGER",
+      "DENMARK",
+      "INTERNATIONAL"
+    ],
+    "bottleType": "beerGreen",
+    "image": "https://res.cloudinary.com/ut5a0auh/image/upload/v1787930467/sitara_wines/beer/Carlsberg_Elephant_2022.png",
+    "source": "Live Website Catalog"
+  },
+  {
+    "id": "beer-15",
+    "name": "Kingfisher Smooth",
+    "brand": "Kingfisher",
+    "category": "Beer",
+    "categorySlug": "beer",
+    "subcategory": "Classic Beer",
+    "style": "Smooth Lager",
+    "note": "Super Smooth Brew",
+    "price": 170,
+    "currency": "INR",
+    "rating": 3.9,
+    "vivinoScore": "3.9",
+    "origin": {
+      "country": "India",
+      "region": "Bengaluru"
+    },
+    "tags": [
+      "CLASSIC BEER",
+      "PREMIUM LAGER",
+      "INDIA",
+      "BENGALURU"
+    ],
+    "bottleType": "beer",
+    "image": "https://res.cloudinary.com/ut5a0auh/image/upload/v1787930502/sitara_wines/beer/Kingfisher_Smooth_2023.png",
+    "source": "Live Website Catalog"
+  },
+  {
+    "id": "beer-16",
+    "name": "Budweiser Magnum",
+    "brand": "Budweiser",
+    "category": "Beer",
+    "categorySlug": "beer",
+    "subcategory": "Classic Beer",
+    "style": "American Strong Lager",
+    "note": "Strong",
+    "price": 210,
+    "currency": "INR",
+    "rating": 4,
+    "vivinoScore": "4.0",
+    "origin": {
+      "country": "USA",
+      "region": "St. Louis"
+    },
+    "tags": [
+      "CLASSIC BEER",
+      "STRONG LAGER",
+      "USA",
+      "ST. LOUIS"
+    ],
+    "bottleType": "beer",
+    "image": "https://res.cloudinary.com/ut5a0auh/image/upload/v1787930460/sitara_wines/beer/Budweiser_Magnum_2023.png",
+    "source": "Live Website Catalog"
+  },
+  {
+    "id": "beer-17",
+    "name": "Kingfisher Mild",
+    "brand": "Kingfisher",
+    "category": "Beer",
+    "categorySlug": "beer",
+    "subcategory": "Classic Beer",
+    "style": "Mild Lager",
+    "note": "Mild Premium Lager",
+    "price": 170,
+    "currency": "INR",
+    "rating": 3.9,
+    "vivinoScore": "3.9",
+    "origin": {
+      "country": "India",
+      "region": "Bengaluru"
+    },
+    "tags": [
+      "CLASSIC BEER",
+      "PREMIUM LAGER",
+      "INDIA",
+      "BENGALURU"
+    ],
+    "bottleType": "beer",
+    "image": "https://res.cloudinary.com/ut5a0auh/image/upload/v1787930499/sitara_wines/beer/Kingfisher_Mild_2024.png",
+    "source": "Live Website Catalog"
+  },
+  {
+    "id": "beer-18",
+    "name": "Kingfisher Ultra Max",
+    "brand": "Kingfisher",
+    "category": "Beer",
+    "categorySlug": "beer",
+    "subcategory": "Classic Beer",
+    "style": "Ultra Max Strong Lager",
+    "note": "Max Malt Strong Lager",
+    "price": 170,
+    "currency": "INR",
+    "rating": 3.9,
+    "vivinoScore": "3.9",
+    "origin": {
+      "country": "India",
+      "region": "Bengaluru"
+    },
+    "tags": [
+      "CLASSIC BEER",
+      "ULTRA LAGER",
+      "INDIA",
+      "BENGALURU"
+    ],
+    "bottleType": "beer",
+    "image": "https://res.cloudinary.com/ut5a0auh/image/upload/v1787930510/sitara_wines/beer/Kingfisher_Ultra_Max_2021.png",
+    "source": "Live Website Catalog"
+  },
+  {
+    "id": "beer-19",
+    "name": "Khajuraho Strong",
+    "brand": "Khajuraho",
+    "category": "Beer",
+    "categorySlug": "beer",
+    "subcategory": "Classic Beer",
+    "style": "Strong Lager",
+    "note": "Super Strong Beer",
+    "price": 160,
+    "currency": "INR",
+    "rating": 3.8,
+    "vivinoScore": "3.8",
+    "origin": {
+      "country": "India",
+      "region": "Brewery Select"
+    },
+    "tags": [
+      "CLASSIC BEER",
+      "LAGER",
+      "INDIA",
+      "BREWERY SELECT"
+    ],
+    "bottleType": "beer",
+    "image": "/bottles/khajuraho_strong.png",
+    "source": "Live Website Catalog"
+  },
+  {
+    "id": "beer-20",
+    "name": "Cannon 10000",
+    "brand": "Cannon 10000",
+    "category": "Beer",
+    "categorySlug": "beer",
+    "subcategory": "Classic Beer",
+    "style": "High Gravity Super Strong Lager",
+    "note": "High Gravity Strong Beer",
+    "price": 160,
+    "currency": "INR",
+    "rating": 3.8,
+    "vivinoScore": "3.8",
+    "origin": {
+      "country": "India",
+      "region": "Brewery Select"
+    },
+    "tags": [
+      "CLASSIC BEER",
+      "LAGER",
+      "INDIA",
+      "BREWERY SELECT"
+    ],
+    "bottleType": "beer",
+    "image": "https://res.cloudinary.com/ut5a0auh/image/upload/v1787930465/sitara_wines/beer/Cannon_10000_2022.png",
+    "source": "Live Website Catalog"
+  },
+  {
+    "id": "beer-21",
+    "name": "Haywards 2000",
+    "brand": "Haywards",
+    "category": "Beer",
+    "categorySlug": "beer",
+    "subcategory": "Classic Beer",
+    "style": "Robust Strong Lager",
+    "note": "Robust Strong Beer",
+    "price": 160,
+    "currency": "INR",
+    "rating": 3.8,
+    "vivinoScore": "3.8",
+    "origin": {
+      "country": "India",
+      "region": "Brewery Select"
+    },
+    "tags": [
+      "CLASSIC BEER",
+      "LAGER",
+      "INDIA",
+      "BREWERY SELECT"
+    ],
+    "bottleType": "beer",
+    "image": "https://res.cloudinary.com/ut5a0auh/image/upload/v1787930480/sitara_wines/beer/Haywards_2000_2021.png",
+    "source": "Live Website Catalog"
+  },
+  {
+    "id": "beer-22",
+    "name": "Shotgun",
+    "brand": "Shotgun",
+    "category": "Beer",
+    "categorySlug": "beer",
+    "subcategory": "Classic Beer",
+    "style": "High Alcohol Brew (15% Alc)",
+    "note": "15% Alc",
+    "price": 160,
+    "currency": "INR",
+    "rating": 3.8,
+    "vivinoScore": "3.8",
+    "origin": {
+      "country": "India",
+      "region": "Brewery Select"
+    },
+    "tags": [
+      "CLASSIC BEER",
+      "LAGER",
+      "INDIA",
+      "BREWERY SELECT"
+    ],
+    "bottleType": "beer",
+    "image": "https://res.cloudinary.com/ut5a0auh/image/upload/v1787930525/sitara_wines/beer/Shotgun.png",
+    "source": "Live Website Catalog"
+  },
+  {
+    "id": "beer-23",
+    "name": "Hoegaarden",
+    "brand": "Hoegaarden",
+    "category": "Beer",
+    "categorySlug": "beer",
+    "subcategory": "Premium Beer",
+    "style": "Craft Belgian Wheat Beer",
+    "note": "Peach / Rose / Wheat",
+    "price": 320,
+    "currency": "INR",
+    "rating": 4.4,
+    "vivinoScore": "4.4",
+    "origin": {
+      "country": "Belgium",
+      "region": "Hoegaarden"
+    },
+    "tags": [
+      "PREMIUM BEER",
+      "WHEAT BEER",
+      "BELGIUM",
+      "HOEGAARDEN"
+    ],
+    "bottleType": "beer",
+    "image": "https://res.cloudinary.com/ut5a0auh/image/upload/v1787930485/sitara_wines/beer/Hoegaarden.png",
+    "source": "Live Website Catalog"
+  },
+  {
+    "id": "beer-24",
+    "name": "Kronenbourg 1664 Blanc",
+    "brand": "Kronenbourg",
+    "category": "Beer",
+    "categorySlug": "beer",
+    "subcategory": "Premium Beer",
+    "style": "French Blanc Wheat Ale",
+    "note": "1664 Blanc",
+    "price": 340,
+    "currency": "INR",
+    "rating": 4.5,
+    "vivinoScore": "4.5",
+    "origin": {
+      "country": "France",
+      "region": "Strasbourg"
+    },
+    "tags": [
+      "PREMIUM BEER",
+      "BLANC ALE",
+      "FRANCE",
+      "STRASBOURG"
+    ],
+    "bottleType": "beerGreen",
+    "image": "https://res.cloudinary.com/ut5a0auh/image/upload/v1787930512/sitara_wines/beer/Kronenbourg_1664_Blanc.png",
+    "source": "Live Website Catalog"
+  },
+  {
+    "id": "beer-25",
+    "name": "Corona Extra",
+    "brand": "Corona",
+    "category": "Beer",
+    "categorySlug": "beer",
+    "subcategory": "Premium Beer",
+    "style": "Cerveza / Pale Cerveza",
+    "note": "World Famous Mexican Beer",
+    "price": 280,
+    "currency": "INR",
+    "rating": 4.3,
+    "vivinoScore": "4.3",
+    "origin": {
+      "country": "Mexico",
+      "region": "Cervecer\u00eda"
+    },
+    "tags": [
+      "PREMIUM BEER",
+      "CERVEZA",
+      "MEXICO",
+      "CERVECER\u00cdA"
+    ],
+    "bottleType": "beerGreen",
+    "image": "https://res.cloudinary.com/ut5a0auh/image/upload/v1787930473/sitara_wines/beer/Corona_Extra.png",
+    "source": "Live Website Catalog"
+  },
+  {
+    "id": "beer-26",
+    "name": "Heineken Silver",
+    "brand": "Heineken",
+    "category": "Beer",
+    "categorySlug": "beer",
+    "subcategory": "Premium Beer",
+    "style": "Smooth Pale Lager",
+    "note": "Extra Refreshing Lager",
+    "price": 220,
+    "currency": "INR",
+    "rating": 4.1,
+    "vivinoScore": "4.1",
+    "origin": {
+      "country": "Netherlands",
+      "region": "International"
+    },
+    "tags": [
+      "PREMIUM BEER",
+      "PALE LAGER",
+      "NETHERLANDS",
+      "INTERNATIONAL"
+    ],
+    "bottleType": "beerGreen",
+    "image": "https://res.cloudinary.com/ut5a0auh/image/upload/v1787930482/sitara_wines/beer/Heineken_Silver.png",
+    "source": "Live Website Catalog"
+  },
+  {
+    "id": "beer-27",
+    "name": "Gorilla OG Hard",
+    "brand": "Gorilla",
+    "category": "Beer",
+    "categorySlug": "beer",
+    "subcategory": "Premium Beer",
+    "style": "Craft Strong Beer",
+    "note": "Hard Punch Craft Beer",
+    "price": 160,
+    "currency": "INR",
+    "rating": 3.8,
+    "vivinoScore": "3.8",
+    "origin": {
+      "country": "India",
+      "region": "Brewery Select"
+    },
+    "tags": [
+      "PREMIUM BEER",
+      "LAGER",
+      "INDIA",
+      "BREWERY SELECT"
+    ],
+    "bottleType": "beer",
+    "image": "https://res.cloudinary.com/ut5a0auh/image/upload/v1787930477/sitara_wines/beer/Gorilla_OG_Hard.png",
+    "source": "Live Website Catalog"
+  },
+  {
+    "id": "beer-28",
+    "name": "IBC Enzo",
+    "brand": "IBC",
+    "category": "Beer",
+    "categorySlug": "beer",
+    "subcategory": "Premium Beer",
+    "style": "Artisanal Craft Beer",
+    "note": "Artisanal Craft Beer",
+    "price": 160,
+    "currency": "INR",
+    "rating": 3.8,
+    "vivinoScore": "3.8",
+    "origin": {
+      "country": "India",
+      "region": "Brewery Select"
+    },
+    "tags": [
+      "PREMIUM BEER",
+      "LAGER",
+      "INDIA",
+      "BREWERY SELECT"
+    ],
+    "bottleType": "beer",
+    "image": "https://res.cloudinary.com/ut5a0auh/image/upload/v1787930488/sitara_wines/beer/IBC_Enzo.png",
+    "source": "Live Website Catalog"
+  },
+  {
+    "id": "beer-29",
+    "name": "IBC Wituno",
+    "brand": "IBC",
+    "category": "Beer",
+    "categorySlug": "beer",
+    "subcategory": "Premium Beer",
+    "style": "Belgian Witbier",
+    "note": "Belgian Style Wheat Ale",
+    "price": 160,
+    "currency": "INR",
+    "rating": 3.8,
+    "vivinoScore": "3.8",
+    "origin": {
+      "country": "India",
+      "region": "Brewery Select"
+    },
+    "tags": [
+      "PREMIUM BEER",
+      "LAGER",
+      "INDIA",
+      "BREWERY SELECT"
+    ],
+    "bottleType": "beer",
+    "image": "https://res.cloudinary.com/ut5a0auh/image/upload/v1787930491/sitara_wines/beer/IBC_Wituno.png",
+    "source": "Live Website Catalog"
+  },
+  {
+    "id": "beer-30",
+    "name": "Bira Boom Super Strong",
+    "brand": "Bira 91",
+    "category": "Beer",
+    "categorySlug": "beer",
+    "subcategory": "Premium Beer",
+    "style": "Craft Super Strong",
+    "note": "Rich Malty Super Strong",
+    "price": 220,
+    "currency": "INR",
+    "rating": 4.2,
+    "vivinoScore": "4.2",
+    "origin": {
+      "country": "India",
+      "region": "Delhi Craft"
+    },
+    "tags": [
+      "PREMIUM BEER",
+      "SUPER STRONG",
+      "INDIA",
+      "DELHI CRAFT"
+    ],
+    "bottleType": "beer",
+    "image": "https://res.cloudinary.com/ut5a0auh/image/upload/v1787930451/sitara_wines/beer/Bira_Boom_Super_Strong.png",
+    "source": "Live Website Catalog"
+  },
+  {
+    "id": "beer-31",
+    "name": "Bira White",
+    "brand": "Bira 91",
+    "category": "Beer",
+    "categorySlug": "beer",
+    "subcategory": "Premium Beer",
+    "style": "Craft White Ale / Wheat",
+    "note": "Low Bitterness Wheat Beer with Orange Peel & Coriander",
+    "price": 220,
+    "currency": "INR",
+    "rating": 4.2,
+    "vivinoScore": "4.2",
+    "origin": {
+      "country": "India",
+      "region": "Delhi Craft"
+    },
+    "tags": [
+      "PREMIUM BEER",
+      "WHITE ALE",
+      "INDIA",
+      "DELHI CRAFT"
+    ],
+    "bottleType": "beer",
+    "image": "https://res.cloudinary.com/ut5a0auh/image/upload/v1787930456/sitara_wines/beer/Bira_White.png",
+    "source": "Live Website Catalog"
+  },
+  {
+    "id": "beer-32",
+    "name": "Bira Blonde",
+    "brand": "Bira 91",
+    "category": "Beer",
+    "categorySlug": "beer",
+    "subcategory": "Premium Beer",
+    "style": "Craft Summer Blonde Lager",
+    "note": "Extra Refreshing Blonde Craft Lager",
+    "price": 220,
+    "currency": "INR",
+    "rating": 4.2,
+    "vivinoScore": "4.2",
+    "origin": {
+      "country": "India",
+      "region": "Delhi Craft"
+    },
+    "tags": [
+      "PREMIUM BEER",
+      "SUMMER BLONDE",
+      "INDIA",
+      "DELHI CRAFT"
+    ],
+    "bottleType": "beer",
+    "image": "https://res.cloudinary.com/ut5a0auh/image/upload/v1787930448/sitara_wines/beer/Bira_Blonde.png",
+    "source": "Live Website Catalog"
+  },
+  {
+    "id": "beer-33",
+    "name": "Bira Gold",
+    "brand": "Bira 91",
+    "category": "Beer",
+    "categorySlug": "beer",
+    "subcategory": "Premium Beer",
+    "style": "Craft Super Strong Wheat",
+    "note": "High Gravity Wheat Strong Beer",
+    "price": 220,
+    "currency": "INR",
+    "rating": 4.2,
+    "vivinoScore": "4.2",
+    "origin": {
+      "country": "India",
+      "region": "Delhi Craft"
+    },
+    "tags": [
+      "PREMIUM BEER",
+      "SUPER STRONG",
+      "INDIA",
+      "DELHI CRAFT"
+    ],
+    "bottleType": "beer",
+    "image": "https://res.cloudinary.com/ut5a0auh/image/upload/v1787930453/sitara_wines/beer/Bira_Gold.png",
+    "source": "Live Website Catalog"
+  },
+  {
+    "id": "beer-34",
+    "name": "Godfather Strong",
+    "brand": "Godfather",
+    "category": "Beer",
+    "categorySlug": "beer",
+    "subcategory": "Premium Beer",
+    "style": "Legendary Strong Indian Beer",
+    "note": "Legendary Strong Indian Beer",
+    "price": 160,
+    "currency": "INR",
+    "rating": 3.8,
+    "vivinoScore": "3.8",
+    "origin": {
+      "country": "India",
+      "region": "Brewery Select"
+    },
+    "tags": [
+      "PREMIUM BEER",
+      "LAGER",
+      "INDIA",
+      "BREWERY SELECT"
+    ],
+    "bottleType": "beer",
+    "image": "https://res.cloudinary.com/ut5a0auh/image/upload/v1787930475/sitara_wines/beer/Godfather_Strong.png",
+    "source": "Live Website Catalog"
+  },
+  {
+    "id": "beer-35",
+    "name": "Bro Code",
+    "brand": "Bro Code",
+    "category": "Beer",
+    "categorySlug": "beer",
+    "subcategory": "Premium Beer",
+    "style": "Sparkling Brut Craft Beer (15% Alc)",
+    "note": "All flavours",
+    "price": 240,
+    "currency": "INR",
+    "rating": 4.1,
+    "vivinoScore": "4.1",
+    "origin": {
+      "country": "India",
+      "region": "Goa"
+    },
+    "tags": [
+      "PREMIUM BEER",
+      "SPARKLING BRUT",
+      "INDIA",
+      "GOA"
+    ],
+    "bottleType": "beerGreen",
+    "image": "https://res.cloudinary.com/ut5a0auh/image/upload/v1787930458/sitara_wines/beer/Bro_Code.png",
+    "source": "Live Website Catalog"
+  },
+  {
+    "id": "init-07",
+    "name": "Bira 91 White Ale",
+    "brand": "Bira 91",
+    "category": "Beer",
+    "categorySlug": "beer",
+    "subcategory": "Beer",
+    "style": "Belgian Wheat Ale",
+    "note": "Low bitterness with orange peel & coriander",
+    "price": 220,
+    "currency": "INR",
+    "rating": 4,
+    "vivinoScore": "4.0",
+    "origin": {
+      "country": "India",
+      "region": "India"
+    },
+    "tags": [
+      "BEER",
+      "CRAFT",
+      "INDIA"
+    ],
+    "bottleType": "beer",
+    "image": "https://images.unsplash.com/photo-1608270586620-248524c67de9?w=600&q=80",
+    "source": "Curated Showcase Dataset"
+  },
+  {
+    "id": "init-08",
+    "name": "Goa Brewing Winter Ale",
+    "brand": "Goa Brewing Co.",
+    "category": "Beer",
+    "categorySlug": "beer",
+    "subcategory": "Beer",
+    "style": "Winter Ale / Craft Beer",
+    "note": "Small batch brewed non-conformist craft ale",
+    "price": 320,
+    "currency": "INR",
+    "rating": 5,
+    "vivinoScore": "5.0",
+    "origin": {
+      "country": "India",
+      "region": "Goa"
+    },
+    "tags": [
+      "BEER",
+      "SEASONAL",
+      "INDIA",
+      "GOA"
+    ],
+    "bottleType": "beer",
+    "image": "https://images.unsplash.com/photo-1535958636474-b021ee887b13?w=600&q=80",
+    "source": "Curated Showcase Dataset"
+  },
+  {
+    "id": "rum-01",
+    "name": "Old Monk XXX",
+    "brand": "Old Monk",
+    "category": "Rum",
+    "categorySlug": "rum",
+    "subcategory": "Rum",
+    "style": "Classic Vatted Dark Rum",
+    "note": "Classic Vatted Dark Rum",
+    "price": 850,
+    "currency": "INR",
+    "rating": 3.9,
+    "vivinoScore": "3.9",
+    "origin": {
+      "country": "India",
+      "region": "Caribbean Blend"
+    },
+    "tags": [
+      "RUM",
+      "DARK SPICED",
+      "INDIA",
+      "CARIBBEAN BLEND"
+    ],
+    "bottleType": "rum",
+    "image": "https://res.cloudinary.com/ut5a0auh/image/upload/v1787930618/sitara_wines/rum/Old_Monk_XXX.png",
+    "source": "Live Website Catalog"
+  },
+  {
+    "id": "rum-02",
+    "name": "Bacardi Black",
+    "brand": "Bacardi",
+    "category": "Rum",
+    "categorySlug": "rum",
+    "subcategory": "Rum",
+    "style": "Premium Dark Rum",
+    "note": "Premium Dark Rum",
+    "price": 1450,
+    "currency": "INR",
+    "rating": 3.9,
+    "vivinoScore": "3.9",
+    "origin": {
+      "country": "Puerto Rico",
+      "region": "Caribbean Blend"
+    },
+    "tags": [
+      "RUM",
+      "DARK RUM",
+      "PUERTO RICO",
+      "CARIBBEAN BLEND"
+    ],
+    "bottleType": "rum",
+    "image": "https://res.cloudinary.com/ut5a0auh/image/upload/v1787930610/sitara_wines/rum/Bacardi_Black.png",
+    "source": "Live Website Catalog"
+  },
+  {
+    "id": "rum-03",
+    "name": "Alpha Bull",
+    "brand": "Alpha Bull",
+    "category": "Rum",
+    "categorySlug": "rum",
+    "subcategory": "Rum",
+    "style": "Craft Dark Rum",
+    "note": "Craft Dark Rum",
+    "price": 850,
+    "currency": "INR",
+    "rating": 3.9,
+    "vivinoScore": "3.9",
+    "origin": {
+      "country": "India",
+      "region": "Caribbean Blend"
+    },
+    "tags": [
+      "RUM",
+      "DARK SPICED",
+      "INDIA",
+      "CARIBBEAN BLEND"
+    ],
+    "bottleType": "rum",
+    "image": "https://res.cloudinary.com/ut5a0auh/image/upload/v1787930608/sitara_wines/rum/Alpha_Bull.png",
+    "source": "Live Website Catalog"
+  },
+  {
+    "id": "rum-04",
+    "name": "McDowell's No.1 Dark Rum",
+    "brand": "McDowell's",
+    "category": "Rum",
+    "categorySlug": "rum",
+    "subcategory": "Rum",
+    "style": "Celebration Dark Rum",
+    "note": "Celebration Rum",
+    "price": 850,
+    "currency": "INR",
+    "rating": 3.9,
+    "vivinoScore": "3.9",
+    "origin": {
+      "country": "India",
+      "region": "Caribbean Blend"
+    },
+    "tags": [
+      "RUM",
+      "DARK SPICED",
+      "INDIA",
+      "CARIBBEAN BLEND"
+    ],
+    "bottleType": "rum",
+    "image": "https://res.cloudinary.com/ut5a0auh/image/upload/v1787930615/sitara_wines/rum/McDowell_s_No_1_Dark_Rum.png",
+    "source": "Live Website Catalog"
+  },
+  {
+    "id": "rum-05",
+    "name": "Captain Morgan (Diageo)",
+    "brand": "Captain Morgan",
+    "category": "Rum",
+    "categorySlug": "rum",
+    "subcategory": "Rum",
+    "style": "Spiced Dark Rum",
+    "note": "Original Spiced Rum",
+    "price": 850,
+    "currency": "INR",
+    "rating": 3.9,
+    "vivinoScore": "3.9",
+    "origin": {
+      "country": "India",
+      "region": "Caribbean Blend"
+    },
+    "tags": [
+      "RUM",
+      "DARK SPICED",
+      "INDIA",
+      "CARIBBEAN BLEND"
+    ],
+    "bottleType": "rum",
+    "image": "https://res.cloudinary.com/ut5a0auh/image/upload/v1787930613/sitara_wines/rum/Captain_Morgan.png",
+    "source": "Live Website Catalog"
+  },
+  {
+    "id": "scotch-01",
+    "name": "Signature",
+    "brand": "Signature",
+    "category": "Scotch",
+    "categorySlug": "scotch",
+    "subcategory": "Scotch",
+    "style": "Rare Blend Scotch Whisky",
+    "note": "Rare Blend",
+    "price": 2800,
+    "currency": "INR",
+    "rating": 4,
+    "vivinoScore": "4.0",
+    "origin": {
+      "country": "Scotland",
+      "region": "Highlands"
+    },
+    "tags": [
+      "SCOTCH",
+      "BLENDED",
+      "SCOTLAND",
+      "HIGHLANDS"
+    ],
+    "bottleType": "whiskeyLuxury",
+    "image": "https://res.cloudinary.com/ut5a0auh/image/upload/v1787930590/sitara_wines/Scotch/Signature.png",
+    "source": "Live Website Catalog"
+  },
+  {
+    "id": "scotch-02",
+    "name": "Vat 69",
+    "brand": "Vat 69",
+    "category": "Scotch",
+    "categorySlug": "scotch",
+    "subcategory": "Scotch",
+    "style": "Blended Scotch Whisky",
+    "note": "Blended Scotch Whisky",
+    "price": 2400,
+    "currency": "INR",
+    "rating": 4.2,
+    "vivinoScore": "4.2",
+    "origin": {
+      "country": "Scotland",
+      "region": "Heritage"
+    },
+    "tags": [
+      "SCOTCH",
+      "BLENDED SCOTCH",
+      "SCOTLAND",
+      "HERITAGE"
+    ],
+    "bottleType": "whiskey",
+    "image": "https://res.cloudinary.com/ut5a0auh/image/upload/v1787930593/sitara_wines/Scotch/Vat_69.png",
+    "source": "Live Website Catalog"
+  },
+  {
+    "id": "scotch-03",
+    "name": "J\u00e4germeister",
+    "brand": "J\u00e4germeister",
+    "category": "Scotch",
+    "categorySlug": "scotch",
+    "subcategory": "Liqueur",
+    "style": "Herbal Liqueur (56 Botanicals)",
+    "note": "Herbal Liqueur",
+    "price": 2400,
+    "currency": "INR",
+    "rating": 4.2,
+    "vivinoScore": "4.2",
+    "origin": {
+      "country": "Germany",
+      "region": "Heritage"
+    },
+    "tags": [
+      "LIQUEUR",
+      "HERBAL LIQUEUR",
+      "GERMANY",
+      "HERITAGE"
+    ],
+    "bottleType": "whiskey",
+    "image": "https://res.cloudinary.com/ut5a0auh/image/upload/v1787930588/sitara_wines/Scotch/J_germeister.png",
+    "source": "Live Website Catalog"
+  },
+  {
+    "id": "vodka-01",
+    "name": "Romanov",
+    "brand": "Romanov",
+    "category": "Vodka",
+    "categorySlug": "vodka",
+    "subcategory": "Vodka",
+    "style": "Classic Grain Vodka",
+    "note": "Classic Grain",
+    "price": 1400,
+    "currency": "INR",
+    "rating": 3.8,
+    "vivinoScore": "3.8",
+    "origin": {
+      "country": "Russia",
+      "region": "Crystal Filtered"
+    },
+    "tags": [
+      "VODKA",
+      "DISTILLED",
+      "RUSSIA",
+      "CRYSTAL FILTERED"
+    ],
+    "bottleType": "vodka",
+    "image": "https://res.cloudinary.com/ut5a0auh/image/upload/v1787930600/sitara_wines/vodka/Romanov.png",
+    "source": "Live Website Catalog"
+  },
+  {
+    "id": "vodka-02",
+    "name": "Romanov",
+    "brand": "Smirnoff",
+    "category": "Vodka",
+    "categorySlug": "vodka",
+    "subcategory": "Vodka",
+    "style": "Triple Distilled Grain Vodka",
+    "note": "Classic Grain Vodka",
+    "price": 1450,
+    "currency": "INR",
+    "rating": 4.1,
+    "vivinoScore": "4.1",
+    "origin": {
+      "country": "USA",
+      "region": "Crystal Filtered"
+    },
+    "tags": [
+      "VODKA",
+      "DISTILLED",
+      "USA",
+      "CRYSTAL FILTERED"
+    ],
+    "bottleType": "vodka",
+    "image": "https://res.cloudinary.com/ut5a0auh/image/upload/v1787930603/sitara_wines/vodka/Smirnoff.png",
+    "source": "Live Website Catalog"
+  },
+  {
+    "id": "vodka-03",
+    "name": "Absolut",
+    "brand": "Absolut",
+    "category": "Vodka",
+    "categorySlug": "vodka",
+    "subcategory": "Vodka",
+    "style": "Swedish Premium Winter Wheat Vodka",
+    "note": "Swedish Premium",
+    "price": 2100,
+    "currency": "INR",
+    "rating": 4.3,
+    "vivinoScore": "4.3",
+    "origin": {
+      "country": "Sweden",
+      "region": "Crystal Filtered"
+    },
+    "tags": [
+      "VODKA",
+      "DISTILLED",
+      "SWEDEN",
+      "CRYSTAL FILTERED"
+    ],
+    "bottleType": "vodka",
+    "image": "https://res.cloudinary.com/ut5a0auh/image/upload/v1787930595/sitara_wines/vodka/Absolut.png",
+    "source": "Live Website Catalog"
+  },
+  {
+    "id": "vodka-04",
+    "name": "White Mischief",
+    "brand": "White Mischief",
+    "category": "Vodka",
+    "categorySlug": "vodka",
+    "subcategory": "Vodka",
+    "style": "Triple Filtered Ultra Smooth Vodka",
+    "note": "Triple Filtered",
+    "price": 1400,
+    "currency": "INR",
+    "rating": 3.8,
+    "vivinoScore": "3.8",
+    "origin": {
+      "country": "Russia",
+      "region": "Crystal Filtered"
+    },
+    "tags": [
+      "VODKA",
+      "DISTILLED",
+      "RUSSIA",
+      "CRYSTAL FILTERED"
+    ],
+    "bottleType": "vodka",
+    "image": "https://res.cloudinary.com/ut5a0auh/image/upload/v1787930605/sitara_wines/vodka/White_Mischief.png",
+    "source": "Live Website Catalog"
+  },
+  {
+    "id": "vodka-06",
+    "name": "Grand Master",
+    "brand": "Grand Master",
+    "category": "Vodka",
+    "categorySlug": "vodka",
+    "subcategory": "Vodka",
+    "style": "Vodka",
+    "note": "",
+    "price": 1400,
+    "currency": "INR",
+    "rating": 3.8,
+    "vivinoScore": "3.8",
+    "origin": {
+      "country": "Russia",
+      "region": "Crystal Filtered"
+    },
+    "tags": [
+      "VODKA",
+      "DISTILLED",
+      "RUSSIA",
+      "CRYSTAL FILTERED"
+    ],
+    "bottleType": "vodka",
+    "image": "",
+    "source": "Live Website Catalog"
+  },
+  {
+    "id": "vodka-07",
+    "name": "Master Delight",
+    "brand": "Master Delight",
+    "category": "Vodka",
+    "categorySlug": "vodka",
+    "subcategory": "Vodka",
+    "style": "Vodka",
+    "note": "",
+    "price": 1400,
+    "currency": "INR",
+    "rating": 3.8,
+    "vivinoScore": "3.8",
+    "origin": {
+      "country": "Russia",
+      "region": "Crystal Filtered"
+    },
+    "tags": [
+      "VODKA",
+      "DISTILLED",
+      "RUSSIA",
+      "CRYSTAL FILTERED"
+    ],
+    "bottleType": "vodka",
+    "image": "",
+    "source": "Live Website Catalog"
+  },
+  {
+    "id": "whk-01",
+    "name": "Blenders Pride",
+    "brand": "Blenders Pride",
+    "category": "Whiskey",
+    "categorySlug": "whiskey",
+    "subcategory": "Classic Whiskey",
+    "style": "Blended Grain & Scotch Malt",
+    "note": "Blended Grain",
+    "price": 1450,
+    "currency": "INR",
+    "rating": 4,
+    "vivinoScore": "4.0",
+    "origin": {
+      "country": "India",
+      "region": "Premium Selection"
+    },
+    "tags": [
+      "CLASSIC WHISKEY",
+      "BLENDED",
+      "INDIA",
+      "PREMIUM SELECTION"
+    ],
+    "bottleType": "whiskey",
+    "image": "https://res.cloudinary.com/ut5a0auh/image/upload/v1787930548/sitara_wines/whiskey/Blenders_Pride.png",
+    "source": "Live Website Catalog"
+  },
+  {
+    "id": "whk-02",
+    "name": "Royal Green",
+    "brand": "Royal Green",
+    "category": "Whiskey",
+    "categorySlug": "whiskey",
+    "subcategory": "Classic Whiskey",
+    "style": "Blended Grain Whisky",
+    "note": "Deluxe Blended Whisky",
+    "price": 1450,
+    "currency": "INR",
+    "rating": 4,
+    "vivinoScore": "4.0",
+    "origin": {
+      "country": "India",
+      "region": "Premium Selection"
+    },
+    "tags": [
+      "CLASSIC WHISKEY",
+      "BLENDED",
+      "INDIA",
+      "PREMIUM SELECTION"
+    ],
+    "bottleType": "whiskey",
+    "image": "https://res.cloudinary.com/ut5a0auh/image/upload/v1787930579/sitara_wines/whiskey/Royal_Green.png",
+    "source": "Live Website Catalog"
+  },
+  {
+    "id": "whk-03",
+    "name": "Classic Gold",
+    "brand": "Classic Gold",
+    "category": "Whiskey",
+    "categorySlug": "whiskey",
+    "subcategory": "Classic Whiskey",
+    "style": "Blended Whisky",
+    "note": "Deluxe Indian Whisky",
+    "price": 1450,
+    "currency": "INR",
+    "rating": 4,
+    "vivinoScore": "4.0",
+    "origin": {
+      "country": "India",
+      "region": "Premium Selection"
+    },
+    "tags": [
+      "CLASSIC WHISKEY",
+      "BLENDED",
+      "INDIA",
+      "PREMIUM SELECTION"
+    ],
+    "bottleType": "whiskey",
+    "image": "/bottles/classic_gold.png",
+    "source": "Live Website Catalog"
+  },
+  {
+    "id": "whk-04",
+    "name": "McDowell's No.1",
+    "brand": "McDowell's",
+    "category": "Whiskey",
+    "categorySlug": "whiskey",
+    "subcategory": "Classic Whiskey",
+    "style": "Original Blended Grain & Spirits",
+    "note": "Original",
+    "price": 1450,
+    "currency": "INR",
+    "rating": 4,
+    "vivinoScore": "4.0",
+    "origin": {
+      "country": "India",
+      "region": "Premium Selection"
+    },
+    "tags": [
+      "CLASSIC WHISKEY",
+      "BLENDED",
+      "INDIA",
+      "PREMIUM SELECTION"
+    ],
+    "bottleType": "whiskey",
+    "image": "https://res.cloudinary.com/ut5a0auh/image/upload/v1787930566/sitara_wines/whiskey/McDowell_s_No_1.png",
+    "source": "Live Website Catalog"
+  },
+  {
+    "id": "whk-05",
+    "name": "DSP Black",
+    "brand": "Director's Special",
+    "category": "Whiskey",
+    "categorySlug": "whiskey",
+    "subcategory": "Classic Whiskey",
+    "style": "DSP Black Deluxe Blended Whisky",
+    "note": "DSP Black Deluxe",
+    "price": 1450,
+    "currency": "INR",
+    "rating": 4,
+    "vivinoScore": "4.0",
+    "origin": {
+      "country": "India",
+      "region": "Premium Selection"
+    },
+    "tags": [
+      "CLASSIC WHISKEY",
+      "BLENDED",
+      "INDIA",
+      "PREMIUM SELECTION"
+    ],
+    "bottleType": "whiskey",
+    "image": "https://res.cloudinary.com/ut5a0auh/image/upload/v1787930553/sitara_wines/whiskey/DSP_Black.png",
+    "source": "Live Website Catalog"
+  },
+  {
+    "id": "whk-06",
+    "name": "Darbi",
+    "brand": "Darbi",
+    "category": "Whiskey",
+    "categorySlug": "whiskey",
+    "subcategory": "Classic Whiskey",
+    "style": "Blended Whisky",
+    "note": "Special Blend",
+    "price": 1450,
+    "currency": "INR",
+    "rating": 4,
+    "vivinoScore": "4.0",
+    "origin": {
+      "country": "India",
+      "region": "Premium Selection"
+    },
+    "tags": [
+      "CLASSIC WHISKEY",
+      "BLENDED",
+      "INDIA",
+      "PREMIUM SELECTION"
+    ],
+    "bottleType": "whiskey",
+    "image": "https://res.cloudinary.com/ut5a0auh/image/upload/v1787930556/sitara_wines/whiskey/Darbi.png",
+    "source": "Live Website Catalog"
+  },
+  {
+    "id": "whk-07",
+    "name": "Imperial Blue",
+    "brand": "Imperial Blue",
+    "category": "Whiskey",
+    "categorySlug": "whiskey",
+    "subcategory": "Classic Whiskey",
+    "style": "Superior Grain & Imported Scotch Malt Blend",
+    "note": "Seagram's Imperial Blue",
+    "price": 1450,
+    "currency": "INR",
+    "rating": 4,
+    "vivinoScore": "4.0",
+    "origin": {
+      "country": "India",
+      "region": "Premium Selection"
+    },
+    "tags": [
+      "CLASSIC WHISKEY",
+      "BLENDED",
+      "INDIA",
+      "PREMIUM SELECTION"
+    ],
+    "bottleType": "whiskey",
+    "image": "https://res.cloudinary.com/ut5a0auh/image/upload/v1787930564/sitara_wines/whiskey/Imperial_Blue.png",
+    "source": "Live Website Catalog"
+  },
+  {
+    "id": "whk-08",
+    "name": "Royal Stag",
+    "brand": "Royal Stag",
+    "category": "Whiskey",
+    "categorySlug": "whiskey",
+    "subcategory": "Classic Whiskey",
+    "style": "Seagram's Select Scotch Malt & Indian Grain Blend",
+    "note": "Seagram's Royal Stag",
+    "price": 1450,
+    "currency": "INR",
+    "rating": 4,
+    "vivinoScore": "4.0",
+    "origin": {
+      "country": "India",
+      "region": "Premium Selection"
+    },
+    "tags": [
+      "CLASSIC WHISKEY",
+      "BLENDED",
+      "INDIA",
+      "PREMIUM SELECTION"
+    ],
+    "bottleType": "whiskey",
+    "image": "https://res.cloudinary.com/ut5a0auh/image/upload/v1787930581/sitara_wines/whiskey/Royal_Stag.png",
+    "source": "Live Website Catalog"
+  },
+  {
+    "id": "whk-09",
+    "name": "Royal Challenge",
+    "brand": "Royal Challenge",
+    "category": "Whiskey",
+    "categorySlug": "whiskey",
+    "subcategory": "Classic Whiskey",
+    "style": "Deep Blended Scotch & Indian Spirits",
+    "note": "Select Premium Whisky",
+    "price": 1450,
+    "currency": "INR",
+    "rating": 4,
+    "vivinoScore": "4.0",
+    "origin": {
+      "country": "India",
+      "region": "Premium Selection"
+    },
+    "tags": [
+      "CLASSIC WHISKEY",
+      "BLENDED",
+      "INDIA",
+      "PREMIUM SELECTION"
+    ],
+    "bottleType": "whiskey",
+    "image": "https://res.cloudinary.com/ut5a0auh/image/upload/v1787930577/sitara_wines/whiskey/Royal_Challenge.png",
+    "source": "Live Website Catalog"
+  },
+  {
+    "id": "whk-10",
+    "name": "Officer's Choice",
+    "brand": "Officer's Choice",
+    "category": "Whiskey",
+    "categorySlug": "whiskey",
+    "subcategory": "Classic Whiskey",
+    "style": "Classic Blended Whisky",
+    "note": "OC Prestige",
+    "price": 1450,
+    "currency": "INR",
+    "rating": 4,
+    "vivinoScore": "4.0",
+    "origin": {
+      "country": "India",
+      "region": "Premium Selection"
+    },
+    "tags": [
+      "CLASSIC WHISKEY",
+      "BLENDED",
+      "INDIA",
+      "PREMIUM SELECTION"
+    ],
+    "bottleType": "whiskey",
+    "image": "https://res.cloudinary.com/ut5a0auh/image/upload/v1787930571/sitara_wines/whiskey/Officer_s_Choice.png",
+    "source": "Live Website Catalog"
+  },
+  {
+    "id": "whk-11",
+    "name": "Antiquity Blue",
+    "brand": "Antiquity",
+    "category": "Whiskey",
+    "categorySlug": "whiskey",
+    "subcategory": "Classic Whiskey",
+    "style": "Ultra Premium Rare Scotch & Malt Blend",
+    "note": "Antiquity Blue Ultra Premium",
+    "price": 1450,
+    "currency": "INR",
+    "rating": 4,
+    "vivinoScore": "4.0",
+    "origin": {
+      "country": "India",
+      "region": "Premium Selection"
+    },
+    "tags": [
+      "CLASSIC WHISKEY",
+      "BLENDED",
+      "INDIA",
+      "PREMIUM SELECTION"
+    ],
+    "bottleType": "whiskey",
+    "image": "https://res.cloudinary.com/ut5a0auh/image/upload/v1787930543/sitara_wines/whiskey/Antiquity_Blue.png",
+    "source": "Live Website Catalog"
+  },
+  {
+    "id": "whk-12",
+    "name": "Rockford Reserve",
+    "brand": "Rockford",
+    "category": "Whiskey",
+    "categorySlug": "whiskey",
+    "subcategory": "Classic Whiskey",
+    "style": "Fine Oak Aged Scottish Malt Blend",
+    "note": "Rockford Reserve Fine Blended",
+    "price": 1450,
+    "currency": "INR",
+    "rating": 4,
+    "vivinoScore": "4.0",
+    "origin": {
+      "country": "India",
+      "region": "Premium Selection"
+    },
+    "tags": [
+      "CLASSIC WHISKEY",
+      "BLENDED",
+      "INDIA",
+      "PREMIUM SELECTION"
+    ],
+    "bottleType": "whiskey",
+    "image": "https://res.cloudinary.com/ut5a0auh/image/upload/v1787930574/sitara_wines/whiskey/Rockford_Reserve.png",
+    "source": "Live Website Catalog"
+  },
+  {
+    "id": "whk-13",
+    "name": "Director's Special",
+    "brand": "Director's Special",
+    "category": "Whiskey",
+    "categorySlug": "whiskey",
+    "subcategory": "Classic Whiskey",
+    "style": "Smooth Mature Grain Blend",
+    "note": "Classic DSP",
+    "price": 1450,
+    "currency": "INR",
+    "rating": 4,
+    "vivinoScore": "4.0",
+    "origin": {
+      "country": "India",
+      "region": "Premium Selection"
+    },
+    "tags": [
+      "CLASSIC WHISKEY",
+      "BLENDED",
+      "INDIA",
+      "PREMIUM SELECTION"
+    ],
+    "bottleType": "whiskey",
+    "image": "https://res.cloudinary.com/ut5a0auh/image/upload/v1787930559/sitara_wines/whiskey/Director_s_Special.png",
+    "source": "Live Website Catalog"
+  },
+  {
+    "id": "whk-14",
+    "name": "Iconic White",
+    "brand": "Iconic White",
+    "category": "Whiskey",
+    "categorySlug": "whiskey",
+    "subcategory": "Classic Whiskey",
+    "style": "Blended Grain Whisky",
+    "note": "Premium White Blend",
+    "price": 1450,
+    "currency": "INR",
+    "rating": 4,
+    "vivinoScore": "4.0",
+    "origin": {
+      "country": "India",
+      "region": "Premium Selection"
+    },
+    "tags": [
+      "CLASSIC WHISKEY",
+      "BLENDED",
+      "INDIA",
+      "PREMIUM SELECTION"
+    ],
+    "bottleType": "whiskey",
+    "image": "https://res.cloudinary.com/ut5a0auh/image/upload/v1787930561/sitara_wines/whiskey/Iconic_White.png",
+    "source": "Live Website Catalog"
+  },
+  {
+    "id": "whk-15",
+    "name": "Sterling Reserve",
+    "brand": "Sterling Reserve",
+    "category": "Whiskey",
+    "categorySlug": "whiskey",
+    "subcategory": "Classic Whiskey",
+    "style": "Blend of Scotch Malts & Indian Grain",
+    "note": "B7 / B10 Blend",
+    "price": 1450,
+    "currency": "INR",
+    "rating": 4,
+    "vivinoScore": "4.0",
+    "origin": {
+      "country": "India",
+      "region": "Premium Selection"
+    },
+    "tags": [
+      "CLASSIC WHISKEY",
+      "BLENDED",
+      "INDIA",
+      "PREMIUM SELECTION"
+    ],
+    "bottleType": "whiskey",
+    "image": "https://res.cloudinary.com/ut5a0auh/image/upload/v1787930583/sitara_wines/whiskey/Sterling_Reserve.png",
+    "source": "Live Website Catalog"
+  },
+  {
+    "id": "whk-16",
+    "name": "All Seasons",
+    "brand": "All Seasons",
+    "category": "Whiskey",
+    "categorySlug": "whiskey",
+    "subcategory": "Classic Whiskey",
+    "style": "Golden Collection Blended Whisky",
+    "note": "Golden Collection",
+    "price": 1450,
+    "currency": "INR",
+    "rating": 4,
+    "vivinoScore": "4.0",
+    "origin": {
+      "country": "India",
+      "region": "Premium Selection"
+    },
+    "tags": [
+      "CLASSIC WHISKEY",
+      "BLENDED",
+      "INDIA",
+      "PREMIUM SELECTION"
+    ],
+    "bottleType": "whiskey",
+    "image": "https://res.cloudinary.com/ut5a0auh/image/upload/v1787930541/sitara_wines/whiskey/All_Seasons.png",
+    "source": "Live Website Catalog"
+  },
+  {
+    "id": "whk-17",
+    "name": "8 PM",
+    "brand": "8 PM",
+    "category": "Whiskey",
+    "categorySlug": "whiskey",
+    "subcategory": "Classic Whiskey",
+    "style": "Rare Blend of Scotch & Indian Grain",
+    "note": "Millionaires' Choice",
+    "price": 1450,
+    "currency": "INR",
+    "rating": 4,
+    "vivinoScore": "4.0",
+    "origin": {
+      "country": "India",
+      "region": "Premium Selection"
+    },
+    "tags": [
+      "CLASSIC WHISKEY",
+      "BLENDED",
+      "INDIA",
+      "PREMIUM SELECTION"
+    ],
+    "bottleType": "whiskey",
+    "image": "https://res.cloudinary.com/ut5a0auh/image/upload/v1787930538/sitara_wines/whiskey/8_PM.png",
+    "source": "Live Website Catalog"
+  },
+  {
+    "id": "whk-18",
+    "name": "Oaksmith Gold / Silver",
+    "brand": "Oaksmith",
+    "category": "Whiskey",
+    "categorySlug": "whiskey",
+    "subcategory": "Classic Whiskey",
+    "style": "Japanese Craftsmanship Blend",
+    "note": "Crafted by Shinji Fukuyo",
+    "price": 1450,
+    "currency": "INR",
+    "rating": 4,
+    "vivinoScore": "4.0",
+    "origin": {
+      "country": "India",
+      "region": "Premium Selection"
+    },
+    "tags": [
+      "CLASSIC WHISKEY",
+      "BLENDED",
+      "INDIA",
+      "PREMIUM SELECTION"
+    ],
+    "bottleType": "whiskey",
+    "image": "https://res.cloudinary.com/ut5a0auh/image/upload/v1787930569/sitara_wines/whiskey/Oaksmith_Gold_Silver.png",
+    "source": "Live Website Catalog"
+  },
+  {
+    "id": "whk-19",
+    "name": "100 Pipers",
+    "brand": "100 Pipers",
+    "category": "Whiskey",
+    "categorySlug": "whiskey",
+    "subcategory": "Classic Whiskey",
+    "style": "Blended Scotch Whisky",
+    "note": "Blended Scotch",
+    "price": 1450,
+    "currency": "INR",
+    "rating": 4,
+    "vivinoScore": "4.0",
+    "origin": {
+      "country": "Scotland",
+      "region": "Heritage"
+    },
+    "tags": [
+      "CLASSIC WHISKEY",
+      "BLENDED",
+      "INDIA",
+      "PREMIUM SELECTION"
+    ],
+    "bottleType": "whiskey",
+    "image": "https://res.cloudinary.com/ut5a0auh/image/upload/v1787930536/sitara_wines/whiskey/100_Pipers.png",
+    "source": "Live Website Catalog"
+  },
+  {
+    "id": "whk-20",
+    "name": "Teacher's",
+    "brand": "Teacher's",
+    "category": "Whiskey",
+    "categorySlug": "whiskey",
+    "subcategory": "Classic Whiskey",
+    "style": "Highland Cream Blended Scotch Whisky",
+    "note": "Highland Cream",
+    "price": 2400,
+    "currency": "INR",
+    "rating": 4.2,
+    "vivinoScore": "4.2",
+    "origin": {
+      "country": "Scotland",
+      "region": "Heritage"
+    },
+    "tags": [
+      "CLASSIC WHISKEY",
+      "SCOTCH",
+      "SCOTLAND",
+      "HERITAGE"
+    ],
+    "bottleType": "whiskey",
+    "image": "https://res.cloudinary.com/ut5a0auh/image/upload/v1787930586/sitara_wines/whiskey/Teacher_s.png",
+    "source": "Live Website Catalog"
+  },
+  {
+    "id": "whk-21",
+    "name": "Ballantine's Finest",
+    "brand": "Ballantine's",
+    "category": "Whiskey",
+    "categorySlug": "whiskey",
+    "subcategory": "Classic Whiskey",
+    "style": "Blended Scotch Whisky",
+    "note": "Blended Scotch",
+    "price": 1450,
+    "currency": "INR",
+    "rating": 4,
+    "vivinoScore": "4.0",
+    "origin": {
+      "country": "Scotland",
+      "region": "Highlands"
+    },
+    "tags": [
+      "CLASSIC WHISKEY",
+      "BLENDED",
+      "INDIA",
+      "PREMIUM SELECTION"
+    ],
+    "bottleType": "whiskey",
+    "image": "https://res.cloudinary.com/ut5a0auh/image/upload/v1787930546/sitara_wines/whiskey/Ballantine_s_Finest.png",
+    "source": "Live Website Catalog"
+  },
+  {
+    "id": "whk-22",
+    "name": "Royal Green (Edition 2)",
+    "brand": "Royal Green",
+    "category": "Whiskey",
+    "categorySlug": "whiskey",
+    "subcategory": "Classic Whiskey",
+    "style": "Blended Whisky",
+    "note": "Master's Blend",
+    "price": 1450,
+    "currency": "INR",
+    "rating": 4,
+    "vivinoScore": "4.0",
+    "origin": {
+      "country": "India",
+      "region": "Premium Selection"
+    },
+    "tags": [
+      "CLASSIC WHISKEY",
+      "BLENDED",
+      "INDIA",
+      "PREMIUM SELECTION"
+    ],
+    "bottleType": "whiskey",
+    "image": "",
+    "source": "Live Website Catalog"
+  },
+  {
+    "id": "whk-23",
+    "name": "Drambeel",
+    "brand": "Drambeel",
+    "category": "Whiskey",
+    "categorySlug": "whiskey",
+    "subcategory": "Classic Whiskey",
+    "style": "Blended Whisky",
+    "note": "Reserve Blend",
+    "price": 1450,
+    "currency": "INR",
+    "rating": 4,
+    "vivinoScore": "4.0",
+    "origin": {
+      "country": "India",
+      "region": "Premium Selection"
+    },
+    "tags": [
+      "CLASSIC WHISKEY",
+      "BLENDED",
+      "INDIA",
+      "PREMIUM SELECTION"
+    ],
+    "bottleType": "whiskey",
+    "image": "",
+    "source": "Live Website Catalog"
+  },
+  {
+    "id": "whk-24",
+    "name": "Monkey Shoulder",
+    "brand": "Monkey Shoulder",
+    "category": "Whiskey",
+    "categorySlug": "whiskey",
+    "subcategory": "Classic Whiskey",
+    "style": "Blended Malt Scotch Whisky",
+    "note": "Blended Malt Scotch",
+    "price": 4400,
+    "currency": "INR",
+    "rating": 4.5,
+    "vivinoScore": "4.5",
+    "origin": {
+      "country": "Scotland",
+      "region": "Speyside"
+    },
+    "tags": [
+      "CLASSIC WHISKEY",
+      "SCOTCH WHISKY",
+      "SCOTLAND",
+      "SPEYSIDE"
+    ],
+    "bottleType": "whiskey",
+    "image": "",
+    "source": "Live Website Catalog"
+  },
+  {
+    "id": "wine-01",
+    "name": "Fratelli",
+    "brand": "Fratelli Vineyards",
+    "category": "Wine",
+    "categorySlug": "wine",
+    "subcategory": "Red Wine",
+    "style": "Estate Sangiovese / Red",
+    "note": "Estate Red & White",
+    "price": 980,
+    "currency": "INR",
+    "rating": 3.8,
+    "vivinoScore": "3.8",
+    "origin": {
+      "country": "India",
+      "region": "Akluj"
+    },
+    "tags": [
+      "RED",
+      "ESTATE SANGIOVESE",
+      "INDIA",
+      "AKLUJ"
+    ],
+    "bottleType": "redWine",
+    "image": "https://res.cloudinary.com/ut5a0auh/image/upload/v1787930428/sitara_wines/wines/Fratelli.png",
+    "source": "Live Website Catalog"
+  },
+  {
+    "id": "wine-02",
+    "name": "Sula",
+    "brand": "Sula Vineyards",
+    "category": "Wine",
+    "categorySlug": "wine",
+    "subcategory": "Red Wine",
+    "style": "Dindori Reserve / Red",
+    "note": "Estate Collection",
+    "price": 1050,
+    "currency": "INR",
+    "rating": 3.9,
+    "vivinoScore": "3.9",
+    "origin": {
+      "country": "India",
+      "region": "Nashik"
+    },
+    "tags": [
+      "RED",
+      "DINDORI RESERVE",
+      "INDIA",
+      "NASHIK"
+    ],
+    "bottleType": "redWine",
+    "image": "https://res.cloudinary.com/ut5a0auh/image/upload/v1787930442/sitara_wines/wines/Sula.png",
+    "source": "Live Website Catalog"
+  },
+  {
+    "id": "wine-03",
+    "name": "Samara",
+    "brand": "Samara",
+    "category": "Wine",
+    "categorySlug": "wine",
+    "subcategory": "Red / White Wine",
+    "style": "Cabernet Shiraz Blend",
+    "note": "Red / White Wine",
+    "price": 1195,
+    "currency": "INR",
+    "rating": 3.8,
+    "vivinoScore": "3.8",
+    "origin": {
+      "country": "India",
+      "region": "Nashik"
+    },
+    "tags": [
+      "RED",
+      "CABERNET SHIRAZ",
+      "INDIA",
+      "NASHIK"
+    ],
+    "bottleType": "redWine",
+    "image": "https://res.cloudinary.com/ut5a0auh/image/upload/v1787930438/sitara_wines/wines/Samara.png",
+    "source": "Live Website Catalog"
+  },
+  {
+    "id": "wine-04",
+    "name": "Sula Cabernet Shiraz",
+    "brand": "Sula Vineyards",
+    "category": "Wine",
+    "categorySlug": "wine",
+    "subcategory": "Red Wine",
+    "style": "Cabernet Shiraz",
+    "note": "Red Wine",
+    "price": 1050,
+    "currency": "INR",
+    "rating": 3.9,
+    "vivinoScore": "3.9",
+    "origin": {
+      "country": "India",
+      "region": "Nashik"
+    },
+    "tags": [
+      "RED",
+      "CABERNET SHIRAZ",
+      "INDIA",
+      "NASHIK"
+    ],
+    "bottleType": "redWine",
+    "image": "https://res.cloudinary.com/ut5a0auh/image/upload/v1787930440/sitara_wines/wines/Sula_Cabernet_Shiraz.png",
+    "source": "Live Website Catalog"
+  },
+  {
+    "id": "wine-05",
+    "name": "Fratelli Kyra",
+    "brand": "Fratelli Vineyards",
+    "category": "Wine",
+    "categorySlug": "wine",
+    "subcategory": "Premium Red Wine",
+    "style": "Kyra Reserve",
+    "note": "Premium Red",
+    "price": 980,
+    "currency": "INR",
+    "rating": 3.8,
+    "vivinoScore": "3.8",
+    "origin": {
+      "country": "India",
+      "region": "Akluj"
+    },
+    "tags": [
+      "RED",
+      "KYRA RESERVE",
+      "INDIA",
+      "AKLUJ"
+    ],
+    "bottleType": "redWine",
+    "image": "https://res.cloudinary.com/ut5a0auh/image/upload/v1787930423/sitara_wines/wines/Fratelli_Kyra.png",
+    "source": "Live Website Catalog"
+  },
+  {
+    "id": "wine-06",
+    "name": "Fratelli Ziva",
+    "brand": "Fratelli Vineyards",
+    "category": "Wine",
+    "categorySlug": "wine",
+    "subcategory": "Aromatic Wine",
+    "style": "Ziva Blend (Aromatic White & Red)",
+    "note": "Aromatic White & Red",
+    "price": 980,
+    "currency": "INR",
+    "rating": 3.8,
+    "vivinoScore": "3.8",
+    "origin": {
+      "country": "India",
+      "region": "Akluj"
+    },
+    "tags": [
+      "RED",
+      "ZIVA BLEND",
+      "INDIA",
+      "AKLUJ"
+    ],
+    "bottleType": "redWine",
+    "image": "https://res.cloudinary.com/ut5a0auh/image/upload/v1787930426/sitara_wines/wines/Fratelli_Ziva.png",
+    "source": "Live Website Catalog"
+  },
+  {
+    "id": "wine-07",
+    "name": "York All Rounder",
+    "brand": "York Winery",
+    "category": "Wine",
+    "categorySlug": "wine",
+    "subcategory": "Red / White Reserve",
+    "style": "Cabernet Shiraz Reserve",
+    "note": "Nashik Reserve",
+    "price": 1195,
+    "currency": "INR",
+    "rating": 3.8,
+    "vivinoScore": "3.8",
+    "origin": {
+      "country": "India",
+      "region": "Nashik"
+    },
+    "tags": [
+      "RED",
+      "CABERNET SHIRAZ",
+      "INDIA",
+      "NASHIK"
+    ],
+    "bottleType": "redWine",
+    "image": "https://res.cloudinary.com/ut5a0auh/image/upload/v1787930445/sitara_wines/wines/York_All_Rounder.png",
+    "source": "Live Website Catalog"
+  },
+  {
+    "id": "wine-08",
+    "name": "Port 10000",
+    "brand": "Port 10000",
+    "category": "Wine",
+    "categorySlug": "wine",
+    "subcategory": "Fortified Wine",
+    "style": "Port Reserve",
+    "note": "Fortified Port Wine",
+    "price": 450,
+    "currency": "INR",
+    "rating": 3.4,
+    "vivinoScore": "3.4",
+    "origin": {
+      "country": "India",
+      "region": "Valley Reserve"
+    },
+    "tags": [
+      "FORTIFIED",
+      "PORT RESERVE",
+      "INDIA",
+      "VALLEY RESERVE"
+    ],
+    "bottleType": "port",
+    "image": "https://res.cloudinary.com/ut5a0auh/image/upload/v1787930436/sitara_wines/wines/Port_10000.png",
+    "source": "Live Website Catalog"
+  },
+  {
+    "id": "wine-09",
+    "name": "Dia",
+    "brand": "Dia",
+    "category": "Wine",
+    "categorySlug": "wine",
+    "subcategory": "Sparkling Wine",
+    "style": "Sparkling Brut Metodo",
+    "note": "Sparkling Wine",
+    "price": 1350,
+    "currency": "INR",
+    "rating": 3.9,
+    "vivinoScore": "3.9",
+    "origin": {
+      "country": "India",
+      "region": "Maharashtra"
+    },
+    "tags": [
+      "SPARKLING",
+      "BRUT METODO",
+      "INDIA",
+      "MAHARASHTRA"
+    ],
+    "bottleType": "sparkling",
+    "image": "https://res.cloudinary.com/ut5a0auh/image/upload/v1787930421/sitara_wines/wines/Dia.png",
+    "source": "Live Website Catalog"
+  },
+  {
+    "id": "init-01",
+    "name": "Sula Rasa Shiraz",
+    "brand": "Sula",
+    "category": "Wine",
+    "categorySlug": "wine",
+    "subcategory": "Red Wine",
+    "style": "Shiraz / Reserve",
+    "note": "Complex, peppery red with oak aging",
+    "price": 1250,
+    "currency": "INR",
+    "rating": 5,
+    "vivinoScore": "5.0",
+    "origin": {
+      "country": "India",
+      "region": "Nashik"
+    },
+    "tags": [
+      "RED WINE",
+      "BEST SELLER",
+      "INDIA",
+      "NASHIK"
+    ],
+    "bottleType": "redWine",
+    "image": "https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?w=600&q=80",
+    "source": "Curated Showcase Dataset"
+  },
+  {
+    "id": "init-02",
+    "name": "La R\u00e9serve Cabernet Sauvignon",
+    "brand": "Grover Zampa",
+    "category": "Wine",
+    "categorySlug": "wine",
+    "subcategory": "Red Wine",
+    "style": "Cabernet Sauvignon",
+    "note": "Aged in French oak barrels",
+    "price": 1450,
+    "currency": "INR",
+    "rating": 5,
+    "vivinoScore": "5.0",
+    "origin": {
+      "country": "India",
+      "region": "Nandi Hills"
+    },
+    "tags": [
+      "RED WINE",
+      "RESERVE",
+      "INDIA",
+      "NANDI HILLS"
+    ],
+    "bottleType": "redWine",
+    "image": "https://images.unsplash.com/photo-1553361371-9b22f78e8b1d?w=600&q=80",
+    "source": "Curated Showcase Dataset"
+  },
+  {
+    "id": "init-03",
+    "name": "Fratelli Sette",
+    "brand": "Fratelli",
+    "category": "Wine",
+    "categorySlug": "wine",
+    "subcategory": "Red Wine",
+    "style": "Sangiovese & Cabernet Sauvignon Blend",
+    "note": "Flagship iconic Indian red wine",
+    "price": 4200,
+    "currency": "INR",
+    "rating": 5,
+    "vivinoScore": "5.0",
+    "origin": {
+      "country": "India",
+      "region": "Akluj"
+    },
+    "tags": [
+      "RED WINE",
+      "PREMIUM",
+      "INDIA",
+      "AKLUJ"
+    ],
+    "bottleType": "redWine",
+    "image": "https://images.unsplash.com/photo-1506377247377-2a5b3b417ebb?w=600&q=80",
+    "source": "Curated Showcase Dataset"
+  },
+  {
+    "id": "init-04",
+    "name": "Charosa Reserve Sauvignon Blanc",
+    "brand": "Charosa",
+    "category": "Wine",
+    "categorySlug": "wine",
+    "subcategory": "White Wine",
+    "style": "Sauvignon Blanc",
+    "note": "Crisp grassy & tropical aromas",
+    "price": 950,
+    "currency": "INR",
+    "rating": 4,
+    "vivinoScore": "4.0",
+    "origin": {
+      "country": "India",
+      "region": "Dindori"
+    },
+    "tags": [
+      "WHITE WINE",
+      "RESERVE",
+      "INDIA",
+      "DINDORI"
+    ],
+    "bottleType": "whiteWine",
+    "image": "https://images.unsplash.com/photo-1566754436893-98224ee05be1?w=600&q=80",
+    "source": "Curated Showcase Dataset"
+  },
+  {
+    "id": "init-05",
+    "name": "Sula Brut Tropicale",
+    "brand": "Sula",
+    "category": "Wine",
+    "categorySlug": "wine",
+    "subcategory": "Sparkling",
+    "style": "Methode Traditionnelle Cr\u00e9mant",
+    "note": "Elegant sparkling ros\u00e9 with floral hints",
+    "price": 1100,
+    "currency": "INR",
+    "rating": 5,
+    "vivinoScore": "5.0",
+    "origin": {
+      "country": "India",
+      "region": "Nashik"
+    },
+    "tags": [
+      "SPARKLING",
+      "NEW",
+      "INDIA",
+      "NASHIK"
+    ],
+    "bottleType": "sparkling",
+    "image": "https://images.unsplash.com/photo-1594946630837-a2d26ff5ff48?w=600&q=80",
+    "source": "Curated Showcase Dataset"
+  },
+  {
+    "id": "init-06",
+    "name": "Pavillon Rouge du Ch\u00e2teau Margaux",
+    "brand": "Ch\u00e2teau Margaux",
+    "category": "Wine",
+    "categorySlug": "wine",
+    "subcategory": "French Wine",
+    "style": "Bordeaux Blend (Cabernet Sauvignon / Merlot)",
+    "note": "Grand vin second wine from Premier Grand Cru Class\u00e9",
+    "price": 18500,
+    "currency": "INR",
+    "rating": 5,
+    "vivinoScore": "5.0",
+    "origin": {
+      "country": "France",
+      "region": "Bordeaux"
+    },
+    "tags": [
+      "FRENCH WINE",
+      "RARE",
+      "FRANCE",
+      "BORDEAUX"
+    ],
+    "bottleType": "redWine",
+    "image": "https://images.unsplash.com/photo-1547595628-c61a29f496f0?w=600&q=80",
+    "source": "Curated Showcase Dataset"
+  },
+  {
+    "id": "init-09",
+    "name": "Vedele Ros\u00e9",
+    "brand": "Vedele",
+    "category": "Wine",
+    "categorySlug": "wine",
+    "subcategory": "Ros\u00e9",
+    "style": "Italian Ros\u00e9",
+    "note": "Fresh strawberry & floral notes",
+    "price": 850,
+    "currency": "INR",
+    "rating": 4,
+    "vivinoScore": "4.0",
+    "origin": {
+      "country": "Italy",
+      "region": "Italy"
+    },
+    "tags": [
+      "ROS\u00c9",
+      "ITALY"
+    ],
+    "bottleType": "roseWine",
+    "image": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600&q=80",
+    "source": "Curated Showcase Dataset"
+  },
+  {
+    "id": "init-10",
+    "name": "Antinori Tignanello",
+    "brand": "Antinori",
+    "category": "Wine",
+    "categorySlug": "wine",
+    "subcategory": "Italian Wine",
+    "style": "Super Tuscan (Sangiovese / Cabernet Blend)",
+    "note": "Legendary milestone Super Tuscan wine",
+    "price": 22500,
+    "currency": "INR",
+    "rating": 5,
+    "vivinoScore": "5.0",
+    "origin": {
+      "country": "Italy",
+      "region": "Tuscany"
+    },
+    "tags": [
+      "ITALIAN WINE",
+      "ICONIC",
+      "ITALY",
+      "TUSCANY"
+    ],
+    "bottleType": "redWine",
+    "image": "https://images.unsplash.com/photo-1584916201218-f4242ceb4809?w=600&q=80",
+    "source": "Curated Showcase Dataset"
+  },
+  {
+    "id": "init-11",
+    "name": "Krsma Sangiovese",
+    "brand": "Krsma",
+    "category": "Wine",
+    "categorySlug": "wine",
+    "subcategory": "Indian Wine",
+    "style": "Sangiovese",
+    "note": "Estate grown in the mineral rich soils of Hampi Hills",
+    "price": 2100,
+    "currency": "INR",
+    "rating": 5,
+    "vivinoScore": "5.0",
+    "origin": {
+      "country": "India",
+      "region": "Hampi"
+    },
+    "tags": [
+      "INDIAN WINE",
+      "ESTATE",
+      "INDIA",
+      "HAMPI"
+    ],
+    "bottleType": "redWine",
+    "image": "https://images.unsplash.com/photo-1474722883778-792e7990302f?w=600&q=80",
+    "source": "Curated Showcase Dataset"
+  },
+  {
+    "id": "init-12",
+    "name": "York Arros Merlot",
+    "brand": "York",
+    "category": "Wine",
+    "categorySlug": "wine",
+    "subcategory": "Merlot",
+    "style": "Merlot / Shiraz Reserve",
+    "note": "Flagship reserve wine aged in American & French oak",
+    "price": 1050,
+    "currency": "INR",
+    "rating": 4,
+    "vivinoScore": "4.0",
+    "origin": {
+      "country": "India",
+      "region": "Nashik"
+    },
+    "tags": [
+      "MERLOT",
+      "RESERVE",
+      "INDIA",
+      "NASHIK"
+    ],
+    "bottleType": "redWine",
+    "image": "https://images.unsplash.com/photo-1516594915697-87eb3b1c14ea?w=600&q=80",
+    "source": "Curated Showcase Dataset"
+  },
+  {
+    "id": "wine-sula-zinfandel-rose",
+    "name": "Sula Zinfandel Ros\u00e9",
+    "brand": "Sula Vineyards",
+    "category": "Wine",
+    "categorySlug": "wine",
+    "subcategory": "Ros\u00e9 Wine",
+    "style": "Ros\u00e9",
+    "note": "Estate Ros\u00e9 Wine",
+    "price": 890,
+    "currency": "INR",
+    "rating": 4.2,
+    "vivinoScore": "4.2",
+    "origin": {
+      "country": "India",
+      "region": "Nashik"
+    },
+    "tags": [
+      "ROS\u00c9",
+      "ZINFANDEL ROS\u00c9",
+      "INDIA",
+      "NASHIK"
+    ],
+    "bottleType": "roseWine",
+    "image": "/bottles/sula_zinfandel_rose.png",
+    "source": "Live Website Catalog"
+  },
+  {
+    "id": "whk-rampur",
+    "name": "Rampur Single Malt",
+    "brand": "Rampur",
+    "category": "Whiskey",
+    "categorySlug": "whiskey",
+    "subcategory": "Single Malt",
+    "style": "Single Malt",
+    "note": "Indian Single Malt Whisky",
+    "price": 5200,
+    "currency": "INR",
+    "rating": 4.7,
+    "vivinoScore": "4.7",
+    "origin": {
+      "country": "India",
+      "region": "Himalayas"
+    },
+    "tags": [
+      "SINGLE MALT",
+      "INDIAN SINGLE MALT",
+      "INDIA",
+      "HIMALAYAS"
+    ],
+    "bottleType": "whiskeyLuxury",
+    "image": "/bottles/rampur.png",
+    "source": "Live Website Catalog"
+  },
+  {
+    "id": "whk-indri",
+    "name": "Indri Trini",
+    "brand": "Indri",
+    "category": "Whiskey",
+    "categorySlug": "whiskey",
+    "subcategory": "Single Malt",
+    "style": "Single Malt",
+    "note": "Three Wood Single Malt",
+    "price": 4800,
+    "currency": "INR",
+    "rating": 4.6,
+    "vivinoScore": "4.6",
+    "origin": {
+      "country": "India",
+      "region": "Haryana"
+    },
+    "tags": [
+      "SINGLE MALT",
+      "TRINI THREE WOOD",
+      "INDIA",
+      "HARYANA"
+    ],
+    "bottleType": "whiskeyLuxury",
+    "image": "/bottles/indri.png",
+    "source": "Live Website Catalog"
+  },
+  {
+    "id": "whk-drambuie",
+    "name": "Drambuie",
+    "brand": "Drambuie",
+    "category": "Whiskey",
+    "categorySlug": "whiskey",
+    "subcategory": "Whisky Liqueur",
+    "style": "Whisky Liqueur",
+    "note": "Scotch Whisky Liqueur",
+    "price": 3800,
+    "currency": "INR",
+    "rating": 4.5,
+    "vivinoScore": "4.5",
+    "origin": {
+      "country": "Scotland",
+      "region": "Isle of Skye"
+    },
+    "tags": [
+      "LIQUEUR",
+      "HEATHER HONEY",
+      "SCOTLAND",
+      "ISLE OF SKYE"
+    ],
+    "bottleType": "whiskeyLuxury",
+    "image": "/bottles/drambuie.png",
+    "source": "Live Website Catalog"
+  },
+  {
+    "id": "scotch-ballantines",
+    "name": "Ballantine's Finest",
+    "brand": "Ballantine's",
+    "category": "Scotch",
+    "categorySlug": "scotch",
+    "subcategory": "Scotch",
+    "style": "Blended Scotch",
+    "note": "Blended Scotch Whisky",
+    "price": 2150,
+    "currency": "INR",
+    "rating": 4.2,
+    "vivinoScore": "4.2",
+    "origin": {
+      "country": "Scotland",
+      "region": "Dumbarton"
+    },
+    "tags": [
+      "SCOTCH",
+      "BLENDED SCOTCH",
+      "SCOTLAND",
+      "DUMBARTON"
+    ],
+    "bottleType": "whiskeyLuxury",
+    "image": "/Scotch/Ballantines.png",
+    "source": "Live Website Catalog"
+  },
+  {
+    "id": "scotch-dewars",
+    "name": "Dewar's White Label",
+    "brand": "Dewar's",
+    "category": "Scotch",
+    "categorySlug": "scotch",
+    "subcategory": "Scotch",
+    "style": "Blended Scotch",
+    "note": "Blended Scotch Whisky",
+    "price": 2350,
+    "currency": "INR",
+    "rating": 4.3,
+    "vivinoScore": "4.3",
+    "origin": {
+      "country": "Scotland",
+      "region": "Highlands"
+    },
+    "tags": [
+      "SCOTCH",
+      "WHITE LABEL",
+      "SCOTLAND",
+      "HIGHLANDS"
+    ],
+    "bottleType": "whiskeyLuxury",
+    "image": "/Scotch/dewars_white_label.png",
+    "source": "Live Website Catalog"
+  },
+  {
+    "id": "vodka-magic-moments",
+    "name": "Magic Moments",
+    "brand": "Radico Khaitan",
+    "category": "Vodka",
+    "categorySlug": "vodka",
+    "subcategory": "Vodka",
+    "style": "Grain Vodka",
+    "note": "Remix Grain Vodka",
+    "price": 850,
+    "currency": "INR",
+    "rating": 4.2,
+    "vivinoScore": "4.2",
+    "origin": {
+      "country": "India",
+      "region": "Radico Khaitan"
+    },
+    "tags": [
+      "VODKA",
+      "GRAIN NEUTRAL",
+      "INDIA",
+      "RADICO KHAITAN"
+    ],
+    "bottleType": "vodka",
+    "image": "/bottles/magic_moments.png",
+    "source": "Live Website Catalog"
+  }
+]
