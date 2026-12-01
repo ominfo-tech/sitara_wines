@@ -68,7 +68,7 @@ export default function Header() {
           }}
         >
           <span>📞 Direct Call Booking: +91 91687 52626</span>
-          <span>✉️ sushilubhe1995@gmail.com</span>
+          <span>✉️ sitarabeerandwines@gmail.com</span>
           <span>✦</span>
           <span>🍷 Authentic Wines &amp; Chilled Beers at Sitara Store</span>
           <span>✦</span>
@@ -80,7 +80,7 @@ export default function Header() {
           <span>✦</span>
 
           <span>📞 Direct Call Booking: +91 91687 52626</span>
-          <span>✉️ sushilubhe1995@gmail.com</span>
+          <span>✉️ sitarabeerandwines@gmail.com</span>
           <span>✦</span>
           <span>🍷 Authentic Wines &amp; Chilled Beers at Sitara Store</span>
           <span>✦</span>

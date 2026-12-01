@@ -157,8 +157,8 @@ export default function Footer() {
             <ul style={linkList}>
               <li><a href="tel:+919168752626" style={footerLink}>{lang === "MR" ? "थेट बुकिंग: +९१ ९१६८७ ५२६२६" : "Direct Phone Booking: +91 91687 52626"}</a></li>
               <li>
-                <a href="mailto:sushilubhe1995@gmail.com" style={{ ...footerLink, display: "inline-flex", alignItems: "center", gap: 7 }}>
-                  <Mail size={14} color="#D2AA62" /> sushilubhe1995@gmail.com
+                <a href="mailto:sitarabeerandwines@gmail.com" style={{ ...footerLink, display: "inline-flex", alignItems: "center", gap: 7 }}>
+                  <Mail size={14} color="#D2AA62" /> sitarabeerandwines@gmail.com
                 </a>
               </li>
               <li><Link to="/contact" style={footerLink}>{t("storeLocation")}</Link></li>
