@@ -18,5 +18,10 @@ export const STORE = {
   emailHref: "mailto:sitarabeerandwines@gmail.com",
   hours: "10:00 AM – 10:30 PM",
   days: "Open all 7 days",
-  directions: `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(FULL_ADDRESS)}`,
+  directions: `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(
+    "Sitara Beer & Wines, Gat No. 700, Shere, Mulshi, Pune, Maharashtra 412108"
+  )}`,
+  mapEmbedUrl: `https://www.google.com/maps?q=${encodeURIComponent(
+    "Sitara Beer & Wines, Gat No. 700, Shere, Mulshi, Pune, Maharashtra 412108"
+  )}&z=15&output=embed`,
 }

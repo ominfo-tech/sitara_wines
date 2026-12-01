@@ -37,6 +37,9 @@ const COPY = {
     emailLabel: "Email",
     directions: "Get Directions",
     callNow: "Call Now",
+    mapEyebrow: "Store Location",
+    mapTitle: "FIND US ON GOOGLE MAPS",
+    mapDesc: "Tap Get Directions to open our exact store pin in Google Maps.",
     formEyebrow: "Quick Enquiry",
     formTitle: "SEND A MESSAGE",
     formDesc: "Fill in your details and send the enquiry on WhatsApp. Our team will reply during store hours.",
@@ -74,6 +77,9 @@ const COPY = {
     emailLabel: "ईमेल",
     directions: "दिशा पहा",
     callNow: "आता कॉल करा",
+    mapEyebrow: "स्टोअर लोकेशन",
+    mapTitle: "गुगल मॅप्सवर आमचे स्टोअर",
+    mapDesc: "गुगल मॅप्समध्ये आमचे अचूक लोकेशन उघडण्यासाठी दिशा पहा वर क्लिक करा.",
     formEyebrow: "झटपट चौकशी",
     formTitle: "मेसेज पाठवा",
     formDesc: "तुमची माहिती भरा आणि व्हॉट्सअॅपवर चौकशी पाठवा. स्टोअरच्या वेळेत आमची टीम उत्तर देईल.",
@@ -553,6 +559,73 @@ export default function ContactPage() {
                   {copy.formNote}
                 </p>
               </form>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Google Map */}
+      <section id="store-map" style={{ padding: "0 0 96px" }}>
+        <div className="container">
+          <div
+            style={{
+              background: "var(--color-cream)",
+              border: "1px solid var(--color-beige)",
+              borderRadius: 24,
+              padding: "28px 28px 24px",
+              boxShadow: "0 12px 34px rgba(36,32,32,0.06)",
+            }}
+          >
+            <div
+              style={{
+                display: "flex",
+                flexWrap: "wrap",
+                alignItems: "flex-end",
+                justifyContent: "space-between",
+                gap: 16,
+                marginBottom: 20,
+              }}
+            >
+              <div>
+                <span style={eyebrowStyle}>{copy.mapEyebrow}</span>
+                <h2
+                  className="display"
+                  style={{
+                    fontSize: "clamp(32px, 4vw, 44px)",
+                    lineHeight: 0.95,
+                    color: "var(--color-burgundy)",
+                    margin: "8px 0 8px",
+                  }}
+                >
+                  {copy.mapTitle}
+                </h2>
+                <p style={{ fontSize: 13, lineHeight: 1.6, color: "var(--color-muted)", margin: 0 }}>
+                  {copy.mapDesc}
+                </p>
+              </div>
+              <a href={STORE.directions} target="_blank" rel="noreferrer" style={primaryButtonStyle}>
+                <Navigation size={16} /> {copy.directions}
+              </a>
+            </div>
+
+            <div
+              style={{
+                borderRadius: 16,
+                overflow: "hidden",
+                border: "1px solid var(--color-beige)",
+                background: "#EFE7DC",
+              }}
+            >
+              <iframe
+                title={`${STORE.name} Google Map`}
+                src={STORE.mapEmbedUrl}
+                width="100%"
+                height="420"
+                style={{ border: 0, display: "block" }}
+                allowFullScreen
+                loading="lazy"
+                referrerPolicy="no-referrer-when-downgrade"
+              />
             </div>
           </div>
         </div>
